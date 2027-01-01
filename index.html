@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Trump Watch</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#141f31;--muted:#9aa9bd;--line:#26354a;--accent:#9fc2ff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#101b2d,#0b1220 260px);color:#f4f7fb;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:720px;margin:auto;padding:22px 16px 44px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:25px;margin:0}.sub{color:var(--muted);font-size:13px;margin-top:5px}.pill{font-size:12px;border:1px solid #41516a;border-radius:99px;padding:6px 10px;color:#c7d6eb;white-space:nowrap}
+.notice{margin:20px 0;padding:13px 14px;background:#17263b;border:1px solid #30435e;border-radius:14px;color:#c9d7e9;font-size:13px;line-height:1.55}
+h2{font-size:16px;margin:22px 0 10px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;margin:10px 0}
+.meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px}.tag{color:#b7d0ff;background:#203553;border-radius:6px;padding:3px 7px}
+.original{font-size:15px;line-height:1.55;margin:14px 0;color:#e5edf8}.translation{font-size:16px;line-height:1.65;margin:0;color:#fff}
+a{color:var(--accent);text-decoration:none}.linkbtn{display:inline-block;background:#203553;border:1px solid #3a5679;color:#eaf2ff;border-radius:12px;padding:11px 14px;font-size:14px;margin:8px 8px 0 0}
+.bottom{color:var(--muted);font-size:12px;line-height:1.6;margin-top:22px}
+.status{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}.status:last-child{border:0}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#d9a441;margin-right:8px}
+</style>
+</head>
+<body><main>
+<div class="top"><div><h1>Trump Watch</h1><div class="sub">特朗普公开消息追踪 · 中文 + English</div></div><span class="pill">iPhone 原型 v0.2</span></div>
+<div class="notice"><strong>当前阶段：来源接入准备</strong><br>目前没有后台采集器，也没有真实推送。我们先接入公开、合规的官方来源；本页面不会伪装成实时监控。</div>
+<h2>第一批官方来源</h2>
+<section class="card">
+<div class="meta"><span>THE WHITE HOUSE</span><span class="tag">公开官方来源</span></div>
+<p class="translation">白宫新闻与总统声明</p>
+<p class="sub">可查看新闻稿、讲话、简报、总统行动和事实说明。RSS 可供后续自动化接入。</p>
+<a class="linkbtn" href="https://www.whitehouse.gov/news/" target="_blank" rel="noopener">打开白宫新闻</a>
+<a class="linkbtn" href="https://www.whitehouse.gov/feed/" target="_blank" rel="noopener">打开官方 RSS</a>
+</section>
+<h2>接入进度</h2>
+<section class="card">
+<div class="status"><span><i class="dot"></i>白宫 RSS</span><span class="sub">已找到公开 Feed · 待接入</span></div>
+<div class="status"><span><i class="dot"></i>X</span><span class="sub">官方 API 收费 · 暂停</span></div>
+<div class="status"><span><i class="dot"></i>Truth Social</span><span class="sub">需授权数据源 · 暂停抓取</span></div>
+<div class="status"><span><i class="dot"></i>Facebook / Instagram</span><span class="sub">需核实可用授权接口</span></div>
+</section>
+<h2>消息展示预览</h2>
+<section class="card">
+<div class="meta"><span>英文原文</span><span>示意内容</span></div>
+<p class="original">An official post will appear here when a compliant source is connected.</p>
+<div class="meta"><span>中文翻译</span><span>示意内容</span></div>
+<p class="translation">接入真实消息后，这里显示中文翻译，并保留英文原文、来源和发布时间。</p>
+</section>
+<div class="bottom">目标是尽可能快地提醒，但一分钟内送达不能保证。需要稳定的服务器、授权数据源和推送配置。费用产生前会先征求你的同意。<br><br>iPhone 使用方法：用 Safari 打开部署后的网页，点“分享”→“添加到主屏幕”。当前文件还没有部署到公网，因此可先保存文件，后续再完成免费托管。</div>
+</main></body></html>

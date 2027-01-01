@@ -1,0 +1,54 @@
+{
+  "dataset_name": "Trump Watch historical seed",
+  "generated_at": "2027-01-01",
+  "records": [
+    {
+      "id": "wh-2026-12-29-veterans-act",
+      "platform": "White House",
+      "published_at": "2026-12-29",
+      "category": "总统公开讲话",
+      "speaker_attribution": "特朗普本人公开讲话（白宫页面归档）",
+      "title_en": "President Trump Signs the Historic Take Care of America’s Veterans Act Into Law",
+      "title_zh": "特朗普总统签署《关爱美国退伍军人法案》成为法律",
+      "summary_zh": "白宫讲话档案列出特朗普于2026年12月29日签署该法案的公开讲话。此处先同步标题和档案元数据，正文需打开原始讲话页面后再完整录入。",
+      "source_url": "https://www.whitehouse.gov/remarks/",
+      "verification": "官方档案索引；待逐条打开原文核验"
+    },
+    {
+      "id": "wh-2026-12-14-national-compact",
+      "platform": "White House",
+      "published_at": "2026-12-14",
+      "category": "总统公开讲话",
+      "speaker_attribution": "特朗普本人公开讲话（白宫页面归档）",
+      "title_en": "President Donald J. Trump Establishes The National Compact to Defeat Violent Crime",
+      "title_zh": "特朗普总统宣布成立打击暴力犯罪国家协作机制",
+      "summary_zh": "白宫讲话档案列出特朗普于2026年12月14日的相关讲话。此处先同步标题和档案元数据，正文需打开原始讲话页面后再完整录入。",
+      "source_url": "https://www.whitehouse.gov/remarks/",
+      "verification": "官方档案索引；待逐条打开原文核验"
+    },
+    {
+      "id": "wh-2026-12-08-national-defense-forum",
+      "platform": "White House",
+      "published_at": "2026-12-08",
+      "category": "总统公开讲话",
+      "speaker_attribution": "特朗普本人公开讲话（白宫页面归档）",
+      "title_en": "President Trump Delivers Remarks at the National Defense Forum",
+      "title_zh": "特朗普总统在国家国防论坛发表讲话",
+      "summary_zh": "白宫讲话档案列出特朗普于2026年12月8日在国家国防论坛的讲话。此处先同步标题和档案元数据，正文需打开原始讲话页面后再完整录入。",
+      "source_url": "https://www.whitehouse.gov/remarks/",
+      "verification": "官方档案索引；待逐条打开原文核验"
+    },
+    {
+      "id": "wh-2026-12-07-mike-waltz-press-secretary",
+      "platform": "White House",
+      "published_at": "2026-12-07",
+      "category": "白宫新闻稿 / 引述特朗普原话",
+      "speaker_attribution": "白宫发布；包含特朗普在 Truth Social 发布的原话引述",
+      "title_en": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
+      "title_zh": "特朗普总统任命前美国驻联合国大使迈克·沃尔兹担任白宫新闻秘书",
+      "summary_zh": "白宫于2026年12月7日发布任命消息，称迈克·沃尔兹将于2027年1月1日出任第38任白宫新闻秘书。页面还引用了特朗普在 Truth Social 发布的相关原话。",
+      "source_url": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
+      "verification": "已核对官方页面；正文及引语可继续补录"
+    }
+  ]
+}

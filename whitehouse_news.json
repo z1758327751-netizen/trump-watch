@@ -1,6 +1,6 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T10:21:21+00:00",
+  "updated_at": "2027-01-02T10:31:13+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
@@ -22,6 +22,14 @@
       "count": 50,
       "latest_published_at": "2027-01-02T08:23:27+00:00",
       "error": ""
+    },
+    "translation": {
+      "ok": true,
+      "mode": "google+placeholder",
+      "count": 80,
+      "pending": 50,
+      "latest_published_at": "",
+      "error": ""
     }
   },
   "state": {},
@@ -41,7 +49,10 @@
         "古巴/委内瑞拉",
         "军事行动"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "ICYMI：新民意调查显示压倒性支持特朗普总统打击古巴共产主义武器威胁",
+      "text_zh": "一项新的全国民意调查显示，两党都支持唐纳德·J·特朗普总统。\n特朗普努力阻止古巴共产主义政权开发威胁美国本土的进攻性武器。\n民意调查发现：调查结果强调了特朗普总统在应对我们西半球威胁方面的果断领导力的重要性。\n美国不会袖手旁观[...]\n 《ICYMI：新民意调查显示压倒性支持特朗普总统打击古巴共产主义武器威胁》一文首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59517",
@@ -57,7 +68,10 @@
       "tags": [
         "行政命令"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "针对与古巴共产主义政权有关的个人和组织的共产党控制法的调查和执行",
+      "text_zh": "给总检察长 国务卿 国家情报总监 总统国家安全事务助理 中央情报局局长 主题：针对与古巴共产主义政权有关的个人和组织的《共产党控制法》的调查和执行根据赋予我的权力[…]\n 《针对与古巴共产党政权有关的个人和组织的共产党控制法的调查和执行》一文首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59508",
@@ -74,7 +88,10 @@
         "关税",
         "行政命令"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "情况说明书：唐纳德·J.\n特朗普采取行动，通过提高对加拿大乘用车和核心汽车零部件的关税来提振美国汽车行业",
+      "text_zh": "促进美国的经济和国家安全：今天，唐纳德·J·布什总统\n特朗普签署公告，将提高对从加拿大进口的加拿大乘用车和核心汽车零部件的关税，以回应加拿大采取的损害美国汽车行业国家安全的行动。\n解决加拿大的报复性关税：特朗普总统正在采取行动保护[...]\n 后情况说明书：唐纳德·J.\n特朗普采取行动通过提高对加拿大乘用车和核心汽车零部件的关税来提振美国汽车行业首次出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59500",
@@ -92,7 +109,10 @@
         "贸易",
         "行政命令"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "加强对美汽车及其零部件进口调整行动",
+      "text_zh": "美利坚合众国总统发布的公告 签署该公告非常重要，因为我们与加拿大的贸易逆差为 900 亿美元，而且还在不断上升。\n由于关税，许多公司正在回到我国。\n他们正在俄亥俄州、密歇根州、阿拉巴马州、佐治亚州、南卡罗来纳州、北卡罗来纳州建设，[...]\n 《加强行动调整美国汽车及其零部件进口》一文首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59503",
@@ -110,7 +130,10 @@
         "贸易",
         "行政命令"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "情况说明书：唐纳德·J.\n特朗普采取进一步贸易行动加速对美国汽车制造业的投资",
+      "text_zh": "巩固美国的汽车工业基础：今天，唐纳德·J·特朗普总统\n特朗普签署贸易公告，通过加速对美国汽车制造业的新的大规模投资以及加强国内汽车和汽车零部件的生产能力来维护我们的国家安全。\n加强经济和国家安全：特朗普总统利用汽车和汽车零部件关税作为工具 [...]\n 后情况说明书：唐纳德·J.\n特朗普采取进一步贸易行动，加速对美国汽车制造业的投资首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59504",
@@ -126,7 +149,10 @@
       "tags": [
         "行政命令"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "进一步加强美国汽车制造并调整美国汽车及汽车零部件进口",
+      "text_zh": "美利坚合众国总统公告 1。\n美国是现代汽车制造的先驱，建立了世界上最强大的汽车工业基地。\n美国汽车制造业一直是我们经济实力、技术领先地位和国家安全的基石。\n国内制造汽车和汽车零部件的能力至关重要[...]\n 《进一步加强美国汽车制造并调整美国汽车及汽车零部件进口》一文首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59489",
@@ -142,7 +168,10 @@
       "tags": [
         "古巴/委内瑞拉"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "民主党人捍卫共产主义古巴——距我们海岸90英里的恐怖主义国家支持者",
+      "text_zh": "民主党人站在共产主义政权和支持恐怖主义的国家一边，这个政权关押持不同政见者，窝藏恐怖分子，并为我们的对手提供了距离美国本土 90 英里的立足点。\n在唐纳德·J.总统之后\n特朗普采取果断行动维护国家安全并压制古巴的无人机计划，民主党人急忙捍卫对古巴的残酷独裁 [...]\n 后《民主党保卫共产主义古巴——离我们海岸九十英里的恐怖主义国家赞助者》首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59486",
@@ -156,7 +185,10 @@
       "category_zh": "简报与声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "特朗普总统签署 7 项国会法案成为法律",
+      "text_zh": "2026 年 12 月 30 日星期三，总统签署成为法律：H.R.\n1628 年，《第 761 坦克营国会金质奖章法案》，该法案向第 761 坦克营集体授予国会金质奖章，以表彰他们在欧洲盟军成功中所发挥的关键作用，并为他们树立的榜样 […]\n 特朗普总统签署 7 项国会法案成为法律的帖子首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59471",
@@ -173,7 +205,10 @@
         "贸易",
         "行政命令"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "根据《非洲增长和机会法案》以及出于其他目的采取某些行动",
+      "text_zh": "美利坚合众国总统公告 1。\n2027 年《持续拨款和延期法案》（公法 119-103）第 2008(a) 条，经修订的 1974 年《贸易法》（“贸易法”）第 506B 条（《美国法典》第 19 章）\n2466b），经修订，以及《2027 年持续拨款和延期法》第 2008(b)(1) 条，经修订的第 […]\n 《根据非洲增长和机会法案以及其他目的采取某些行动》的帖子首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59457",
@@ -190,7 +225,10 @@
         "贸易",
         "行政命令"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "情况说明书：唐纳德·J.\n特朗普通过保护美国铜精炼行业应对国家安全风险",
+      "text_zh": "加强美国的铜精炼工业：今天，唐纳德·J.\n特朗普根据1962年《贸易扩展法》第232条签署了一项公告，以解决进口精炼铜对美国构成的国家安全威胁，并提高美国精炼铜的产量。\n解决对国家的威胁[...]\n 后情况说明书：唐纳德·J.\n特朗普通过保护美国铜精炼工业解决国家安全风险首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59464",
@@ -207,7 +245,10 @@
         "贸易",
         "行政命令"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "进一步加大力度调整美国铜进口",
+      "text_zh": "美利坚合众国总统公告 1。\n在 2025 年 7 月 30 日第 10962 号公告（调整美国铜进口）中，我发现，根据经修订的 1962 年贸易扩展法第 232 条（19 U.S.C.\n1862）（第 232 条），铜正在[...]进口到美国\n 《进一步加强行动调整美国铜进口》一文首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59462",
@@ -221,7 +262,10 @@
       "category_zh": "总统行政行动",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "应对索马里局势对美国构成的威胁",
+      "text_zh": "根据美利坚合众国宪法和法律（包括《国际紧急经济权力法》（50 U.S.C.\n1701 et seq.）（IEEPA），《国家紧急状态法》（50 U.S.C.\n1601 等），以及《美国法典》第 3 章第 301 条，特此命令：第 1 条。\n[…]\n 解决索马里局势对美国构成的威胁的帖子首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59456",
@@ -237,7 +281,10 @@
       "tags": [
         "行政命令"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "情况说明书：唐纳德·J.\n特朗普保护美国\n停止向索马里汇款以维护国家安全",
+      "text_zh": "禁止向索马里汇款：今天，唐纳德·J·总统\n特朗普签署了一项行政命令，禁止从美国或通过美国或从美国向索马里国家转移资金。\n保护美国的人，无论身在何处\n国家安全并阻止美国泄密\n恐怖分子的海外资源。\n保护美国纳税人并阻止索马里恐怖分子 [...]\n 后情况说明书：唐纳德·J.\n特朗普保护美国\n《通过终止向索马里转移资金来维护国家安全》首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59451",
@@ -251,7 +298,10 @@
       "category_zh": "简报与声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "特朗普总统签署 65 项国会法案成为法律",
+      "text_zh": "总统签署成为法律：H.R.\n197，《2025 年温尼比戈什湖土地交换法》，指导明尼苏达州奇珀瓦国家森林内指定联邦土地的等价交换； H.R.\n255，其中将位于德克萨斯州拉伯克的退伍军人事务部社区门诊诊所命名为伯尼·米特迈耶中将 VA […]\n 特朗普总统签署 65 项国会法案成为法律的帖子首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59448",
@@ -265,7 +315,10 @@
       "category_zh": "简报与声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "特朗普总统签署 103 项国会法案成为法律并发出 3 项否决权",
+      "text_zh": "总统签署成为法律：H.J.Res。\n210，不批准环境保护局的决定通知，该通知批准加州空气资源委员会授权修改其远洋船舶停泊法规的请求； H.J.Res。\n213，不批准环境保护局批准加州空气资源委员会授权请求的决定通知[...]\n 特朗普总统将 103 项国会法案签署为法律并发出 3 项否决权的帖子首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59438",
@@ -282,7 +335,10 @@
         "古巴/委内瑞拉",
         "军事行动"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "美洲之盾关于古巴的联合声明",
+      "text_zh": "我们，参加“美洲之盾”计划的国家的国家元首和政府首脑，认识到美国对古巴无人机和导弹能力发展的报道所表达的安全关切。\n我们重申我们对解决西半球和平与安全威胁的共同承诺，并适当[...]\n 美洲之盾关于古巴的联合声明首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59433",
@@ -299,7 +355,10 @@
         "古巴/委内瑞拉",
         "军事行动"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "拉丁美洲领导人团结起来支持特朗普总统对古巴的决定性打击",
+      "text_zh": "今晚，唐纳德·J.\n特朗普召集了“美洲之盾”的领导人，西半球的合作伙伴对他的决定性精确打击表示强烈支持，这些打击摧毁了距美国海岸仅 90 英里的古巴共产党政权的进攻性无人机和导弹计划。\n领导人谴责残暴的独裁政权，要求自由的古巴，并赞扬[...]\n 拉丁美洲领导人集会支持特朗普总统对古巴的决定性打击后的帖子首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59419",
@@ -313,7 +372,10 @@
       "category_zh": "简报与声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "2026 年白宫圣诞节：装饰志愿者和表演者",
+      "text_zh": "第一夫人梅拉尼娅·特朗普和总统唐纳德·J·特朗普\n特朗普延续了深受喜爱的年度传统，欢迎全国各地的志愿者来到白宫，通过节日装饰和表演，帮助让“2026年白宫圣诞节：鲜花盛开的美国”变得栩栩如生。\n全国各地的社区正在庆祝被选为代表他们的当地表演者和装饰师[...]\n 2026 年白宫圣诞节后：志愿者装饰者和表演者首先出现在《白宫》上。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59407",
@@ -329,7 +391,10 @@
       "tags": [
         "军事行动"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "他们在说什么：特朗普总统下令进行精确打击，消除对美国本土的直接威胁",
+      "text_zh": "12 月 28 日，唐纳德·J.\n特朗普的方向，美国\n军方和美国\n南方司令部进行了精确打击，摧毁了古巴共产党政权的进攻性无人机和导弹计划——这是距离美国海岸仅 90 英里的直接威胁。\n特朗普总统宣布袭击取得圆满成功，并让该政权注意到[...]\n 《他们在说什么：特朗普总统下令精确打击，消除对美国本土的直接威胁》一文首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59381",
@@ -343,7 +408,10 @@
       "category_zh": "简报与声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "总统在国家效忠宣誓日致辞",
+      "text_zh": "250多年来，我们的效忠誓言所体现的建国价值观和不可动​​摇的精神支撑着我们的人民，加强了我们的共和国，并使美国成为世界历史上最强大的正义力量。\n在这个国家效忠宣誓日，我们将宣誓中激动人心的话语视为[...]的庄严誓言。\n 国家效忠日总统致辞首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59378",
@@ -360,7 +428,10 @@
         "古巴/委内瑞拉",
         "军事行动"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "情况说明书：特朗普总统采取果断行动消除古巴无人机和导弹对美国本土的威胁",
+      "text_zh": "消除对美国本土的直接威胁：特朗普总统永远不会允许敌对的共产主义政权开发和部署能够从我们自己的半球威胁美国人的致命武器。\n在他的指导下，美国军方和美国\n南方司令部对古巴的进攻性无人机和导弹计划进行了精确打击，消除了[...]\n 后情况说明书：特朗普总统采取果断行动消除古巴对美国本土的无人机和导弹威胁首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59371",
@@ -374,7 +445,10 @@
       "category_zh": "白宫声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "特朗普总统签署历史性的《照顾美国退伍军人法案》，为我们国家的英雄做出贡献",
+      "text_zh": "今天，唐纳德·J.\n特朗普签署了《理查德·斯塔少校照顾美国退伍军人法案》，实现了自特朗普总统第一任期签署《退伍军人事务部使命法案》以来退伍军人医疗保健最重大的扩展。\n这项具有里程碑意义的立法推动了特朗普总统对退伍军人服务的历史性转变，以他第一个任期取得的进展为基础，并重申了 [...]\n 特朗普总统签署历史性的《照顾美国退伍军人法案》，为我们国家的英雄做出贡献，这篇文章首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59372",
@@ -388,7 +462,10 @@
       "category_zh": "简报与声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "国会法案 H.R.\n8481 和 H.R.\n9237 签署法律",
+      "text_zh": "2026 年 12 月 28 日星期一，总统签署成为法律：H.R.\n8481，“2026 年凯利法律法案”，允许某些联邦性犯罪和暴力犯罪的受害者获得针对犯罪者的永久、终身非接触禁令；和 H.R.\n9237，“理查德·斯塔少校照顾美国退伍军人法案”，该法案针对政府和[...]\n 国会法案后 H.R.\n8481 和 H.R.\n《9237 Signed into Law》首先出现在《白宫》上。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59365",
@@ -402,7 +479,10 @@
       "category_zh": "情况说明书",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "情况说明书：唐纳德·J.\n特朗普签署凯利法案",
+      "text_zh": "保护受害者免受施虐者的侵害：今天，唐纳德·J·布什总统\n特朗普签署了《2026 年凯利法律法案》（简称《法案》），使其成为法律，以保护涉及暴力或性虐待的严重犯罪行为的受害者免受施虐者的侵害。\n加强对受害者的保护：特朗普总统正在确保暴力或性虐待的受害者得到终身保护，免受施虐者的侵害。\n让美国再次安全：总统 [...]\n 后情况说明书：唐纳德·J.\n特朗普签署凯莉定律首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59364",
@@ -416,7 +496,10 @@
       "category_zh": "情况说明书",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "情况说明书：唐纳德·J.\n特朗普签署《理查德·斯塔少校照顾美国退伍军人法案》成为法律",
+      "text_zh": "扩大医疗保健服务范围并为美国英雄创造机会：今天，唐纳德·J·布什总统\n特朗普签署了《理查德·斯塔少校照顾美国退伍军人法案》，以加速和扩大退伍军人获得医疗保健和就业机会的机会，这是自 2018 年《退伍军人事务部使命法案》以来对退伍军人来说最重要的法案。\n这项立法完成了 […] 的彻底转变\n 后情况说明书：唐纳德·J.\n特朗普签署《理查德·斯塔少校照顾美国退伍军人法案》成为法律，首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59349",
@@ -430,7 +513,10 @@
       "category_zh": "简报与声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "乔治·华盛顿将军横渡特拉华河 250 周年总统致辞",
+      "text_zh": "250年前的今天，美国独立事业被乔治·华盛顿将军和2400名爱国者光荣拯救，他们在夜深人静的时候冒着冰封的特拉华河，以震惊世界的特伦顿胜利，拯救了革命，使大陆军走上了最终的胜利之路。\n今天，[…]\n 乔治·华盛顿将军横渡特拉华河 250 周年的总统致辞首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59346",
@@ -444,7 +530,10 @@
       "category_zh": "简报与声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "总统圣诞节致辞",
+      "text_zh": "两千多年前，我们的主和救世主耶稣基督诞生在伯利恒城一个简陋的马槽里。\n两千年后，这个神圣而欢乐的奇迹仍然是人类最珍贵、最奇妙的礼物。\n今年圣诞节，我们与基督里的兄弟姐妹一起庆祝儿子的诞生 [...]\n 总统圣诞节致辞首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59325",
@@ -460,7 +549,10 @@
       "tags": [
         "行政命令"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "保护美国工人免受企业白领工作外包的影响",
+      "text_zh": "致商务部长 劳工部长 管理和预算办公室主任 总统国内政策助理 总统经济政策助理 经济顾问委员会主席 主题：保护美国工人免受企业离岸外包影响白领工作 [...]\n 《保护美国工人免受企业白领工作外包》一文首先出现在《白宫》上。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59288",
@@ -476,7 +568,10 @@
       "tags": [
         "行政命令"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "情况说明书：唐纳德·J.\n特朗普保护美国工人免受企业白领工作外包的影响",
+      "text_zh": "保护美国就业：今天，唐纳德·J.\n特朗普签署了一份总统备忘录，指示他的政府确定可用于保护美国白领工作免于外包的总统权力。\n阻止美国就业机会的离岸外包：在特朗普总统的领导下，美国公司利用低成本外国劳动力削弱美国工人的时代已经结束。\n特朗普总统扭转了数十年的损失[…]\n 后情况说明书：唐纳德·J.\n特朗普保护美国工人免受企业白领工作外包的影响首先出现在白宫。",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59339",
@@ -490,7 +585,10 @@
       "category_zh": "白宫声明",
       "via": "whitehouse-rss",
       "tags": [],
-      "importance": "normal"
+      "importance": "normal",
+      "title_zh": "他们在说什么：特朗普总统签署历史性农业法案成为法律",
+      "text_zh": "总统唐纳德·J.\n特朗普签署了《2026 年农业、食品和国家安全法案》，这是自特朗普总统第一任期以来第一个全面的五年期农业法案。\n经过多年的临时延期和拜登时代的忽视，特朗普总统再次为勤劳的农民、牧场主和农村家庭带来了真正的确定性、稳定和救济 […]\n 《他们在说什么：特朗普总统签署历史性农业法案成为法律》一文首先出现在白宫。",
+      "translated_via": "google+placeholder"
     }
   ],
   "posts": [
@@ -508,7 +606,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117889632457081462",
@@ -526,7 +626,9 @@
       "tags": [
         "伊朗"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "明天上午 9 点将在海湖庄园举行新闻发布会，参谋长联席会议主席凯恩将军、战争部长皮特·赫格斯、中央情报局局长约翰·拉特克利夫和国家情报总监杰伊·克莱顿将讨论并记录迄今为止对世界恐怖主义支持者伊朗伊斯兰共和国的成功袭击。\n我也同样会参加。\n感谢您对此事的关注！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117889134011222781",
@@ -547,7 +649,9 @@
         "军事行动",
         "石油能源"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "唐纳德·J. 的声明\n特朗普，美利坚合众国总统\n 今晚，美国通过导弹、空中和无人机袭击袭击了伊朗伊斯兰共和国，此类袭击在现代军事时代是罕见的。\n历任总统早就应该这样做，但没有人有勇气和意愿这样做！\n伊朗对美国和其他国家的长期、持续的袭击已经持续了47年。\n在此期间，数千名美国士兵丧生，更不用说大量士兵和其他人被伊朗最喜欢的武器路边炸弹（IED）炸死。\n由于伊朗及其领导人，特别是卡西姆·苏莱马尼将军，成千上万的人失去了双腿和手臂，并遭受严重伤害，以至于他们的生活被伊朗愤怒和完全暴力的行动所摧毁。\n最重要的是，伊朗距离拥有核武器只有几周的时间，直到我们的大型 B-2 轰炸机在 2025 年 6 月 21 日/22 日的午夜之锤行动中攻击了他们。\n此外，非常重要的是，我们终止了巴拉克·侯赛因·奥巴马的《联合全面行动计划》，或者用一些人的话说，《美国向伊朗核投降法案》。”\n 近几个月来，伊朗日益明目张胆的行为包括——针对总统、内阁和美国的大规模致命阴谋和暗杀活动。\n立法者、他们的家人和我们的军事人员，化学武器的快速发展，包括计划在大型人口中心散布芬太尼雾化剂，对全球航运和世界商业的不断升级的攻击，包括采矿和关闭霍尔木兹海峡，以造成世界石油和能源短缺，重新推动核武器，利用圣战组织在整个西方策划恐怖袭击，寻求可以打击西方首都的远程导弹，开发可以攻击西方首都的攻击无人机。偷运给全球各地的恐怖分子，最近，75,000 名伊朗抗议者被杀害，还有更多人被恶意和不公正地监禁。\n 我敦促国会和世界审查我最近解密的特定情报。\n这样做，所有人都会清楚，我有绝对的义务采取行动。\n伊斯兰革命卫队是全球伊斯兰恐怖的源头，他们有杀死我们所有人的强烈愿望。\n这种“癌症”必须被根除。\n从袭击美国开始，它已经成为世界的祸害太久了。\n1979 年美国大使馆和劫持我们的外交官为人质，1983 年美国海军陆战队轰炸机（造成 241 人死亡），以及 2000 年科尔号航空母舰爆炸，造成 17 名美国人死亡。\n 从那时起，这些宗教狂热分子在整个中东地区播下了混乱、死亡和破坏的种子，并致力于变得更加危险。\n最重要的是，世界上最大的恐怖主义支持者永远不可能拥有核武器。\n外交获得了多次机会。\n“最高领袖”和伊斯兰革命卫队不仅多次违背了承诺，而且还浪费了谈判一项公平公正协议的多次尝试。\n 请让本声明代表这样一个事实：如果伊朗以任何方式、形式攻击地区能源，其能源以及伊朗基础设施和经济的其他要素将同时被消灭！\n经过几十年伊朗的谋杀、恐怖和勒索，漫长的等待结束了。\n最重要的是，伊朗永远不会拥有核武器！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117888492347828514",
@@ -563,7 +667,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "“特朗普总统干得好！\n有一天，他们会把这件事写进历史书。\n现在，激进左派拒绝谈论它！\n只有一个唐纳德·J.\n特朗普！”\n欧文 Q.\n施瓦茨",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117888015452800530",
@@ -579,7 +685,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117887045851457218",
@@ -595,7 +703,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "大家新年快乐！\n潜力巨大，也许比以往任何时候都更大！\n我们的国家已经完全准备好“摇滚乐！”我们的财务状况从未如此强大，全国各地开设了数以千计的企业、工厂和工厂。\n如果共和党和民主党能够团结起来，记录就会被打破。\n如果不这样做，就会浪费很多时间，但世界仍将继续。\n我非常荣幸能够在如此重要的历史时刻担任你们的总统。\n希望接下来的两年会变得非常非常特别！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117884249988458670",
@@ -611,7 +721,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117883591863130778",
@@ -629,7 +741,9 @@
       "tags": [
         "古巴/委内瑞拉"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "今天，我自豪地签署了一项命令，实施《共产主义控制法》，这是艾森豪威尔总统领导下颁布的两党立法，旨在防止在美国境内活动的极端主义或煽动组织（包括外国组织）与古巴共产主义政权非法密谋，或非法寻求推翻美国。\n共产主义政府制度。\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117882955905792965",
@@ -645,7 +759,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "我很高兴地宣布，李·泽尔丁（Lee Zeldin）除了担任美国环境保护署署长（他的工作非常出色）之外，还将担任美国驻联合国代理大使，立即生效。\n他不仅将倡导全球和平与稳定，还将确保美国因通过实力带来和平而受到赞誉！\n祝贺李，担任这个非常重要的附加角色 - 与您所做的其他一切一样，您将成为一名出色的最高级别大使！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117882536901441330",
@@ -664,7 +780,9 @@
         "伊朗",
         "古巴/委内瑞拉"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "关于我收到人民和士兵被蒸发的“战争色情图片”的故事，尽管我很喜欢它，但这是假新闻！\n我不仅不接受，如果接受，我也会被排斥。\n这些都是人们编造的故事，他们希望保持相关性，但已经失去了他们无法做到的可信度。\n对我来说，对这些事情做出回应很重要，尽管没有理由这样做。\n就伊朗而言，我们在很长一段时间内失去了 18 人，而其他战争中则有数十万人丧生，而且我赢得了委内瑞拉和伊朗的战争。\n参见附图。\n不要相信这些已经失去威望和相关性的人。\n他们浪费时间，抓住救命稻草。\n这些都是编造的故事、小说，而这并不是 MAGA 的全部内容！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117882535897213269",
@@ -680,7 +798,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "美国正在以前所未有的方式获胜！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117882337545287492",
@@ -696,7 +816,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117882336072961049",
@@ -712,7 +834,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117881302998171390",
@@ -728,7 +852,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117878662018538215",
@@ -744,7 +870,9 @@
       "is_repost": true,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "RT @ Schoenlaw https://www.\nfacebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117877736746332124",
@@ -760,7 +888,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117877736315756265",
@@ -776,7 +906,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117875578860643972",
@@ -794,7 +926,9 @@
       "tags": [
         "俄乌"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "我刚刚与弗拉基米尔·普京总统就与俄罗斯和乌克兰的战争进行了交谈。\n他刚刚释放了 1,000 名囚犯，此外还将进行 1,404 名囚犯的交换，双方各 702 人。\n我很高兴地向大家报告，这一切都将在新年之前完成，以便每个遭受如此苦难的人都可以回家与家人团聚。\n它将在明天举行。\n我强烈感觉到普京总统希望结束战争，看到和平！\n同样，欧洲领导人希望看到和平——这是一个强大的组合！\n感谢您对此事的关注。\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117873334808007853",
@@ -810,7 +944,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "RT：https://truthsocial.com/users/realDonaldTrump/statuses/117873332616341920",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117873332616341920",
@@ -826,7 +962,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117871799739142256",
@@ -842,7 +980,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117871228995453942",
@@ -858,7 +998,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117871228513031271",
@@ -874,7 +1016,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117871227878130682",
@@ -890,7 +1034,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117871227374314970",
@@ -906,7 +1052,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117871227182127455",
@@ -922,7 +1070,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117870064469828702",
@@ -943,7 +1093,9 @@
         "石油能源",
         "贸易"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "伊朗迫切希望达成一项协议，这对美国乃至世界来说都将是一个传奇，但他们之所以坚持，是因为民主党不断以各种形式的报复和蔑视来威胁共和党。\n这是美国内部软弱和不团结的巨大迹象\n是一张“希望证书”，除非“希望”从他们非常邪恶的头脑中消失，否则协议将无法达成。\n我们与伊朗处于一码线上，他们的军队没了，他们的经济没了，他们的石油没了，他们的钱没了，他们的精神也没了——唯一没有消失的是通货膨胀，现在是301%。\n如果民主党和共和党之间有哪怕一点点团结的迹象，战争就会立即结束！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117870040941951467",
@@ -961,7 +1113,9 @@
       "tags": [
         "俄乌"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "我的团队在阿布扎比谈判达成的俄罗斯和乌克兰协议中涉及的最后 1,400 名战俘（双方各 700 名）将于 12 月 30 日至 31 日在白俄罗斯交换和释放，预计将及时回国过新年。\n \n这将完成这场可怕的战争中最大规模的战俘交换，通过美国和我作为你们总统的外交努力使之成为可能。\n我要感谢白俄罗斯总统卢卡申科为主办此次交流所提供的协助，感谢普京总统和泽连斯基总统为实现这一目标所做的承诺。\n \n数以千计经历了这么多苦难的家庭终于将在这个假期与亲人团聚。\n这些美丽而感人的重聚有力地提醒我们通过外交可以取得什么成果。\n现在，让我们结束战争！\n \n圣诞节停火是另一个非常积极的步骤。\n新年停火将于莫斯科时间 12 月 31 日凌晨 12:01 开始。\n我希望双方充分履行已达成的承诺。\n \n我们将继续努力让更多的人回家，停止杀戮，并最终实现俄罗斯和乌克兰之间的持久和平！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117869487473543002",
@@ -977,7 +1131,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "RT：https://truthsocial.com/users/realDonaldTrump/statuses/117869486558353463",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117869486558353463",
@@ -993,7 +1149,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117866982208571279",
@@ -1009,7 +1167,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117866137126861663",
@@ -1025,7 +1185,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117865331131693890",
@@ -1047,7 +1209,9 @@
         "石油能源",
         "移民边境"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "对古巴的袭击在美国境内非常受欢迎，尤其是在西班牙裔社区中。\n即将成为法国前总统的埃马纽埃尔·马克龙(Emmanuel Macron)反对这次罢工，法国与古巴绝对没有关系，也永远不会有任何关系。\n为什么法国会关心我们为重要的美国利益所做的事情，在这种情况下，距离我们的边境 90 英里？\n伊曼纽尔应该关注法国大革命，在我们说话的时候，法国大革命似乎正在发生，而不是古巴，那里的古巴裔美国人和各种西班牙裔人正在迈阿密的街道上欢快地跳舞——他们应该如此！\n古巴问题多年前就应该由其他总统解决。\n与伊曼纽尔不同，我负责处理事务，包括帮助欧洲解决乌克兰问题，并保持霍尔木兹海峡开放，以便欧洲和世界许多其他地区继续获得比战争开始前运输的更多的石油！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117864767166802159",
@@ -1063,7 +1227,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117864172960691863",
@@ -1081,7 +1247,9 @@
       "tags": [
         "古巴/委内瑞拉"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "9:30 在海湖庄园举行关于 CUBA 的新闻发布会！\n谢谢你！\n总裁DJT",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862674195337436",
@@ -1100,7 +1268,9 @@
         "古巴/委内瑞拉",
         "军事行动"
       ],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "美国总统的声明\n 在我的指示下，美国军方和美国南方司令部对古巴发动了精确打击，以消除其进攻性无人机和导弹计划，这一计划意义重大。\n我们摧毁了哈瓦那港的军事设施和海军造船厂，古巴政权在那里建造、组装和测试各种可能直接威胁美国的两栖和空中攻击无人机。\n这些只是古巴建设中的一些非常强大的武器，这些武器有可能被用来对付美利坚合众国、我们的船只、航道、飞机等。\n（如下图）。\n我们对古巴的打击完全成功，所有进攻性武器（数量众多）都已被消灭和销毁。\n如果古巴对美国采取任何进攻行动，那么古巴将面临更强大、更严厉的打击。\n我们已上锁、装载完毕，准备出发！\n古巴不可能在没有报复或后果的情况下建造和储存强大的武器。\n古巴官员不应该把钱花在武器上，而应该集中精力帮助他们的伟大人民，他们自 1959 年 1 月 1 日起 68 年来一直遭受酷刑、监禁、杀害、饿死，并被迫像地球上少数国家一样遭受苦难。\n无论过去还是现在，它都是一个不应该允许存在的残酷独裁政权。\n美国准备好、愿意并且有能力帮助古巴实现自由、快乐和成功。\n感谢您对此事的关注。\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862670278092375",
@@ -1116,7 +1286,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862669715462754",
@@ -1132,7 +1304,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862669125940957",
@@ -1148,7 +1322,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862667677288296",
@@ -1164,7 +1340,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862667190548396",
@@ -1180,7 +1358,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862666468979481",
@@ -1196,7 +1376,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862664949740809",
@@ -1212,7 +1394,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862664364562305",
@@ -1228,7 +1412,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862663724698314",
@@ -1244,7 +1430,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862662830350078",
@@ -1260,7 +1448,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862293862756022",
@@ -1276,7 +1466,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "特朗普在对《纽约时报》的法律诉讼中取得胜利，法官允许关键诽谤索赔继续进行：https://www.\nnewsmax.com/newsfront/trump-ny times-defamation/2026/11/19/id/1276942/",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862291840347436",
@@ -1292,7 +1484,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "白宫：随着假日销售打破记录，特朗普经济“咆哮、飙升”：https://www.\nnewsmax.com/finance/streettalk/white-house-donald-trump-economy/2026/11/30/id/1277931/",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117862290112322521",
@@ -1308,7 +1502,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "特朗普在 2026 年取得 17 项重大成就：https://www.\nnewsmax.com/newsfront/donald-t rump-congress-economy/2026/12/25/id/1280734/",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117861484835504835",
@@ -1324,7 +1520,9 @@
       "is_repost": false,
       "via": "trumpfm-rss",
       "tags": [],
-      "importance": "high"
+      "importance": "high",
+      "text_zh": "肯尼迪中心荣誉奖现已在哥伦比亚广播公司播出。\n看看吧，这真是一场精彩的演出！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google+placeholder"
     },
     {
       "id": "x:2134778629884354654",

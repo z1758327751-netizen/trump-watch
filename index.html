@@ -1,46 +1,367 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827"><title>Trump Watch</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Trump Watch">
+<title>Trump Watch · 特朗普发言追踪</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.svg">
 <style>
-:root{color-scheme:dark;--bg:#0b1220;--panel:#131f32;--muted:#9eacc0;--line:#29384d;--accent:#78a9ff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#eef4ff;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{max-width:760px;margin:auto;padding:24px 16px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-h1{font-size:28px;margin:0}.sub,.meta,.muted{color:var(--muted)}.pill{border:1px solid #35517a;border-radius:99px;padding:3px 10px;color:#b9d3ff;font-size:12px}
-.notice{margin:20px 0;padding:14px;border:1px solid #735b2d;background:#2a2418;border-radius:12px;color:#f4dca6}
-h2{font-size:19px;margin:26px 0 10px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
-.meta{font-size:13px;display:flex;gap:8px;flex-wrap:wrap}.title-en{font-weight:650;margin:8px 0 4px}.title-zh{font-size:18px;font-weight:650;margin:5px 0 8px}.summary{margin:8px 0}.actions a{color:var(--accent);text-decoration:none}
-.status{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#101a2a;color:var(--muted)}
-footer{margin-top:30px;color:var(--muted);font-size:12px}
-</style></head><body><main>
-<div class="top"><div><h1>Trump Watch</h1><div class="sub">特朗普公开消息追踪 · 中文 + English</div></div><span class="pill">白宫 RSS 接入版</span></div>
-<div class="notice"><strong>说明：</strong>本页读取白宫公开 RSS。自动更新由 GitHub Actions 定时执行，通常每 15 分钟尝试一次；GitHub 可能延迟，不能保证 1 分钟内提醒。白宫 RSS 不等于特朗普所有社交平台发言。</div>
-<h2>白宫官方消息</h2><div id="rss-status" class="status">正在读取白宫消息……</div><section id="rss-events"></section>
-<h2>历史消息</h2><div id="history-status" class="status">正在读取历史数据……</div><section id="history-events"></section>
-<footer>Trump Watch · 英文标题与摘要来自白宫 RSS；中文暂标为机器翻译待接入，不会伪装成已核实译文。页面不在 iPhone 后台持续运行，也不提供系统级实时推送。</footer>
-</main><script>
-function addCard(list,item,platform){
- const card=document.createElement('article');card.className='card';
- const meta=document.createElement('div');meta.className='meta';meta.textContent=[item.published_at||item.published,platform||item.platform||'THE WHITE HOUSE',item.category||'官方消息'].filter(Boolean).join(' · ');
- const en=document.createElement('div');en.className='title-en';en.textContent=item.title_en||item.title||'（无标题）';
- const zh=document.createElement('div');zh.className='title-zh';zh.textContent=item.title_zh||'中文翻译待接入';
- const summary=document.createElement('p');summary.className='summary';summary.textContent=item.summary_zh||item.summary||'';
- const actions=document.createElement('div');actions.className='actions';
- if(item.source_url||item.link){const a=document.createElement('a');a.href=item.source_url||item.link;a.target='_blank';a.rel='noopener noreferrer';a.textContent='查看白宫原文 ↗';actions.appendChild(a);}
- card.append(meta,en,zh,summary,actions);list.appendChild(card);
+:root{color-scheme:dark;--bg:#0b1220;--panel:#131f32;--muted:#9eacc0;--line:#29384d;--accent:#78a9ff;--red:#ff7a72;--gold:#f4dca6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#eef4ff;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px 48px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-size:28px;margin:0}.sub{color:var(--muted)}
+.pill{border:1px solid #35517a;border-radius:99px;padding:3px 10px;color:#b9d3ff;font-size:12px;white-space:nowrap}
+.status{margin:18px 0 6px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#101a2a;color:var(--muted);font-size:13px}
+.src{display:inline-flex;align-items:center;gap:6px;margin-right:14px}
+.dot{width:8px;height:8px;border-radius:50%;background:#5b6b82;display:inline-block}
+.dot.ok{background:#43d17c}.dot.bad{background:var(--red)}
+.controls{position:sticky;top:0;background:var(--bg);padding:12px 0 10px;z-index:2}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{background:#16263e;color:#cfe0f7;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;cursor:pointer}
+.tab.active{background:#24508f;border-color:#3a6db3;color:#fff}
+.row{display:flex;gap:10px;align-items:center;margin-top:10px}
+.row input[type=search]{flex:1;background:#101a2a;border:1px solid var(--line);border-radius:10px;color:#eef4ff;padding:9px 12px;font-size:15px;min-width:0}
+.toggle{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:14px;white-space:nowrap;cursor:pointer}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.card.high{border-left:3px solid var(--red)}
+.meta{color:var(--muted);font-size:13px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.badge{font-size:12px;font-weight:650;border-radius:6px;padding:1px 8px;color:#fff}
+.badge.x{background:#000;border:1px solid #3a4658}
+.badge.truth{background:#5b3a8e}
+.badge.whitehouse{background:#24508f}
+.badge.history{background:#3c4a5e}
+.imp{color:var(--red);font-weight:650;font-size:12px}
+.title{font-weight:650;font-size:17px;margin:8px 0 4px}
+.text{margin:8px 0;white-space:pre-wrap;word-break:break-word}
+.text.clamped{display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 2px}
+.chip{font-size:12px;color:var(--gold);border:1px solid #735b2d;border-radius:99px;padding:1px 9px}
+.metrics{color:var(--muted);font-size:13px;margin-top:6px}
+.media{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.media img{max-width:100%;max-height:320px;border-radius:10px;border:1px solid var(--line)}
+.actions{margin-top:10px;display:flex;gap:16px;flex-wrap:wrap}
+.actions a,.actions button{color:var(--accent);text-decoration:none;background:none;border:none;padding:0;font-size:15px;cursor:pointer}
+.empty{padding:22px 14px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center;margin:16px 0}
+footer{margin-top:30px;color:var(--muted);font-size:12px;line-height:1.7}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div>
+      <h1>Trump Watch</h1>
+      <div class="sub">特朗普发言追踪 · X + Truth Social + 白宫</div>
+    </div>
+    <span class="pill">每 15 分钟自动更新</span>
+  </div>
+
+  <div id="status" class="status">正在读取数据……</div>
+
+  <div class="controls">
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-filter="all">全部</button>
+      <button class="tab" data-filter="x">X 发言</button>
+      <button class="tab" data-filter="truth">Truth 发言</button>
+      <button class="tab" data-filter="whitehouse">白宫</button>
+      <button class="tab" data-filter="history">历史</button>
+    </div>
+    <div class="row">
+      <input type="search" id="search" placeholder="搜索关键词，如 tariff / Iran / 中国">
+      <label class="toggle"><input type="checkbox" id="important"> 只看重要</label>
+    </div>
+  </div>
+
+  <section id="feed"></section>
+
+  <footer>
+    数据来源：白宫官网 RSS；X @realDonaldTrump（官方 API / 公开嵌入源 / 公开存档镜像）；
+    Truth Social @realDonaldTrump（公开存档镜像，他通常先在这里发布声明）。
+    自动采集每 15 分钟运行一次，GitHub 定时任务可能延迟，不能保证分钟级提醒；
+    本页不在 iPhone 后台持续运行，也不提供系统级推送。英文原文为准，中文标签为关键词自动标注。
+  </footer>
+</main>
+
+<script>
+const state = { filter: "all", query: "", importantOnly: false, items: [] };
+
+function fmtTime(iso) {
+  if (!iso) return "时间未知";
+  const d = new Date(iso);
+  if (isNaN(d)) return iso;
+  const beijing = d.toLocaleString("zh-CN", {
+    timeZone: "Asia/Shanghai", month: "numeric", day: "numeric",
+    hour: "2-digit", minute: "2-digit", hour12: false
+  });
+  const mins = Math.round((Date.now() - d.getTime()) / 60000);
+  let rel = "";
+  if (mins < 1) rel = "刚刚";
+  else if (mins < 60) rel = mins + " 分钟前";
+  else if (mins < 60 * 24) rel = Math.round(mins / 60) + " 小时前";
+  else rel = Math.round(mins / 1440) + " 天前";
+  return beijing + "（北京时间）· " + rel;
 }
-(async()=>{
- const rs=document.getElementById('rss-status'),rl=document.getElementById('rss-events');
- try{
-  const r=await fetch('./whitehouse_news.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);
-  const d=await r.json(),items=Array.isArray(d.items)?d.items:[];
-  rs.textContent='已载入 '+items.length+' 条白宫 RSS 消息；数据更新时间：'+(d.updated_at||'未知')+'。';
-  items.forEach(x=>addCard(rl,x,'白宫 RSS'));
-  if(!items.length)rs.textContent='RSS 数据文件目前为空，等待首次自动采集。';
- }catch(e){rs.textContent='白宫消息暂不可用：'+e.message+'。请检查仓库是否已上传 whitehouse_news.json。'}
- const hs=document.getElementById('history-status'),hl=document.getElementById('history-events');
- try{const r=await fetch('./trump_watch_historical_seed.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('未找到历史 JSON');const d=await r.json(),items=Array.isArray(d.records)?d.records:[];hs.textContent='已载入 '+items.length+' 条历史记录。';items.sort((a,b)=>(b.published_at||'').localeCompare(a.published_at||''));items.forEach(x=>addCard(hl,x,x.platform||'历史资料'));}
- catch(e){hs.textContent='历史数据暂未载入（'+e.message+'）；若仓库没有历史 JSON 文件，可先忽略。'}
-})();
-</script></body></html>
+
+function fmtCount(n) {
+  if (n == null) return null;
+  if (n >= 10000) return (n / 10000).toFixed(1).replace(/\.0$/, "") + "万";
+  return String(n);
+}
+
+function safeHref(url) {
+  try {
+    const u = new URL(url);
+    return u.protocol === "https:" ? u.href : null;
+  } catch { return null; }
+}
+
+const PLATFORM_LABEL = {
+  x: "X", truth: "Truth Social", whitehouse: "白宫", history: "历史"
+};
+
+function addCard(list, item) {
+  const card = document.createElement("article");
+  card.className = "card" + (item.importance === "high" ? " high" : "");
+
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  const badge = document.createElement("span");
+  badge.className = "badge " + item.platform;
+  badge.textContent = PLATFORM_LABEL[item.platform] || item.platform;
+  meta.appendChild(badge);
+  const metaText = document.createElement("span");
+  metaText.textContent = [
+    item.source_label, item.category_zh, fmtTime(item.published_at)
+  ].filter(Boolean).join(" · ");
+  meta.appendChild(metaText);
+  if (item.importance === "high") {
+    const imp = document.createElement("span");
+    imp.className = "imp";
+    imp.textContent = "● 重要";
+    meta.appendChild(imp);
+  }
+  card.appendChild(meta);
+
+  if (item.title) {
+    const title = document.createElement("div");
+    title.className = "title";
+    title.textContent = item.title_zh ? item.title_zh : item.title;
+    card.appendChild(title);
+    if (item.title_zh) {
+      const en = document.createElement("div");
+      en.className = "meta";
+      en.textContent = item.title;
+      card.appendChild(en);
+    }
+  }
+
+  const bodyText = item.summary_zh || item.text || "";
+  if (bodyText) {
+    const text = document.createElement("p");
+    text.className = "text" + (bodyText.length > 700 ? " clamped" : "");
+    text.textContent = bodyText;
+    card.appendChild(text);
+    if (bodyText.length > 700) {
+      const actions = document.createElement("div");
+      actions.className = "actions";
+      const btn = document.createElement("button");
+      btn.textContent = "展开全文";
+      btn.onclick = () => {
+        const clamped = text.classList.toggle("clamped");
+        btn.textContent = clamped ? "展开全文" : "收起";
+      };
+      actions.appendChild(btn);
+      card.appendChild(actions);
+    }
+  }
+
+  if (item.tags && item.tags.length) {
+    const chips = document.createElement("div");
+    chips.className = "chips";
+    item.tags.forEach(t => {
+      const chip = document.createElement("span");
+      chip.className = "chip";
+      chip.textContent = t;
+      chips.appendChild(chip);
+    });
+    card.appendChild(chips);
+  }
+
+  if (item.media && item.media.length) {
+    const media = document.createElement("div");
+    media.className = "media";
+    item.media.forEach(src => {
+      const href = safeHref(src);
+      if (!href) return;
+      const img = document.createElement("img");
+      img.src = href;
+      img.loading = "lazy";
+      img.referrerPolicy = "no-referrer";
+      img.alt = "帖子配图";
+      media.appendChild(img);
+    });
+    if (media.children.length) card.appendChild(media);
+  }
+
+  if (item.metrics) {
+    const parts = [];
+    const likes = fmtCount(item.metrics.likes);
+    const reposts = fmtCount(item.metrics.reposts);
+    const replies = fmtCount(item.metrics.replies);
+    const views = fmtCount(item.metrics.views);
+    if (likes) parts.push("赞 " + likes);
+    if (reposts) parts.push("转 " + reposts);
+    if (replies) parts.push("评 " + replies);
+    if (views) parts.push("浏览 " + views);
+    if (parts.length) {
+      const m = document.createElement("div");
+      m.className = "metrics";
+      m.textContent = parts.join(" · ");
+      card.appendChild(m);
+    }
+  }
+
+  const actions = document.createElement("div");
+  actions.className = "actions";
+  const link = safeHref(item.link || item.source_url || "");
+  if (link) {
+    const a = document.createElement("a");
+    a.href = link;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.textContent = item.platform === "truth" ? "查看存档原文 ↗" : "查看原文 ↗";
+    actions.appendChild(a);
+  }
+  const archive = safeHref(item.archive_link || "");
+  if (archive && archive !== link) {
+    const a = document.createElement("a");
+    a.href = archive;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.textContent = "存档镜像 ↗";
+    actions.appendChild(a);
+  }
+  if (actions.children.length) card.appendChild(actions);
+
+  list.appendChild(card);
+}
+
+function render() {
+  const feed = document.getElementById("feed");
+  feed.replaceChildren();
+  const q = state.query.trim().toLowerCase();
+  const visible = state.items.filter(item => {
+    if (state.filter !== "all" && item.platform !== state.filter) return false;
+    if (state.importantOnly && item.importance !== "high") return false;
+    if (q) {
+      const hay = [item.title, item.title_zh, item.text, item.summary_zh,
+                   (item.tags || []).join(" ")].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  if (!visible.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = state.items.length
+      ? "当前筛选下没有内容，换个关键词或分类试试。"
+      : "数据还没有采集到。自动采集每 15 分钟运行一次，稍后再刷新看看。";
+    feed.appendChild(empty);
+    return;
+  }
+  visible.slice(0, 120).forEach(item => addCard(feed, item));
+}
+
+function renderStatus(data) {
+  const el = document.getElementById("status");
+  el.replaceChildren();
+  const names = { x: "X", truth: "Truth", whitehouse: "白宫" };
+  const sources = data.sources || {};
+  Object.keys(names).forEach(key => {
+    const s = sources[key];
+    const span = document.createElement("span");
+    span.className = "src";
+    const dot = document.createElement("span");
+    dot.className = "dot" + (s ? (s.ok ? " ok" : " bad") : "");
+    span.appendChild(dot);
+    const label = document.createElement("span");
+    label.textContent = names[key] + (s ? " " + s.count + " 条" : " 未接入");
+    span.appendChild(label);
+    el.appendChild(span);
+  });
+  const line = document.createElement("div");
+  line.style.marginTop = "6px";
+  line.textContent = data.updated_at
+    ? "数据更新于 " + fmtTime(data.updated_at) + "；无新消息时不重复更新。"
+    : "尚未完成首次采集。";
+  el.appendChild(line);
+}
+
+async function load() {
+  const status = document.getElementById("status");
+  try {
+    const r = await fetch("./whitehouse_news.json?" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const data = await r.json();
+    renderStatus(data);
+    const posts = Array.isArray(data.posts) ? data.posts : [];
+    const whitehouse = Array.isArray(data.items) ? data.items : [];
+    state.items = posts.concat(whitehouse);
+  } catch (e) {
+    status.textContent = "数据读取失败：" + e.message;
+    state.items = [];
+  }
+  try {
+    const r = await fetch("./trump_watch_historical_seed.json?" + Date.now(), { cache: "no-store" });
+    if (r.ok) {
+      const data = await r.json();
+      const records = (Array.isArray(data.records) ? data.records : []).map(rec => ({
+        platform: "history",
+        source_label: rec.platform || "历史资料",
+        category_zh: rec.category || "",
+        title: rec.title_en || "",
+        title_zh: rec.title_zh || "",
+        summary_zh: rec.summary_zh || "",
+        text: "",
+        link: rec.source_url || "",
+        published_at: rec.published_at ? rec.published_at + "T00:00:00Z" : "",
+        importance: "normal",
+        tags: []
+      }));
+      state.items = state.items.concat(records);
+    }
+  } catch { /* 历史数据可选，失败不影响主信息流 */ }
+  state.items.sort((a, b) =>
+    (b.published_at || "").localeCompare(a.published_at || ""));
+  render();
+}
+
+document.getElementById("tabs").addEventListener("click", e => {
+  const btn = e.target.closest(".tab");
+  if (!btn) return;
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  btn.classList.add("active");
+  state.filter = btn.dataset.filter;
+  render();
+});
+document.getElementById("search").addEventListener("input", e => {
+  state.query = e.target.value;
+  render();
+});
+document.getElementById("important").addEventListener("change", e => {
+  state.importantOnly = e.target.checked;
+  render();
+});
+
+load();
+setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>

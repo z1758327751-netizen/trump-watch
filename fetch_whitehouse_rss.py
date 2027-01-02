@@ -1,33 +1,533 @@
 #!/usr/bin/env python3
-import json, urllib.request, xml.etree.ElementTree as ET
-from datetime import datetime, timezone
-from pathlib import Path
-from html import unescape
-import re
+"""Trump Watch unified collector.
 
-FEED = "https://www.whitehouse.gov/feed/"
-OUT = Path("whitehouse_news.json")
-req = urllib.request.Request(FEED, headers={"User-Agent": "TrumpWatchRSS/1.0"})
-with urllib.request.urlopen(req, timeout=30) as response:
-    raw = response.read()
-root = ET.fromstring(raw)
-items = []
-for node in root.findall(".//item"):
-    def val(tag):
-        e = node.find(tag)
-        return (e.text or "").strip() if e is not None else ""
-    title, link = val("title"), val("link")
-    if not title or not link:
-        continue
-    summary = re.sub(r"<[^>]+>", " ", unescape(val("description")))
-    summary = re.sub(r"\s+", " ", summary).strip()
-    items.append({
-        "title": title, "title_en": title, "title_zh": "中文翻译待接入",
-        "link": link, "published": val("pubDate"), "summary": summary,
-        "category": "白宫官方 RSS"
-    })
-    if len(items) >= 60:
-        break
-payload = {"source": FEED, "updated_at": datetime.now(timezone.utc).isoformat(), "items": items}
-OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-print(f"Saved {len(items)} White House items")
+The filename is kept from v1 so the existing GitHub Actions workflow
+(which runs this script and commits whitehouse_news.json) keeps working
+without a workflow edit. It now collects three sources into that one
+data file:
+
+  1. White House official RSS   https://www.whitehouse.gov/news/feed/
+     (v1 used /feed/ which is 404, so nothing was ever collected.)
+  2. Donald Trump on X (@realDonaldTrump), layered:
+       a. Official X API v2, only if the X_BEARER_TOKEN secret is set.
+          Pay-per-use (~$0.005/post read, deduped per UTC day); the
+          since_id cursor in the data file means steady-state runs
+          only pay for genuinely new posts.
+       b. X's public embed (syndication) timeline, no auth needed.
+          Returns roughly the 20 most recent posts; may throttle.
+       c. trump.fm public archive RSS as a fallback/supplement.
+  3. Truth Social (@realDonaldTrump) via the trump.fm archive RSS.
+     His statements usually appear there first and are only reposted
+     to X as screenshots, so X alone would miss/delay them.
+
+Design rules:
+  * A failing source never wipes previously collected data.
+  * Items are merged/deduped and accumulated (caps below), so the
+    page keeps history even when a feed only exposes recent items.
+  * The data file is only rewritten when content actually changes,
+    so the 15-minute schedule does not spam commits.
+"""
+
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from html import unescape
+from pathlib import Path
+
+OUT = Path(__file__).with_name("whitehouse_news.json")
+HANDLE = "realDonaldTrump"
+
+WHITEHOUSE_FEED = "https://www.whitehouse.gov/news/feed/"
+X_SYNDICATION = (
+    "https://syndication.twitter.com/srv/timeline-profile/screen-name/" + HANDLE
+)
+TRUMPFM_X_RSS = "https://trump.fm/rss/twitter.xml"
+TRUMPFM_TRUTH_RSS = "https://trump.fm/rss/truth.xml"
+X_API = "https://api.x.com/2"
+
+MAX_WHITEHOUSE = 120
+MAX_POSTS = 250
+USER_AGENT = (
+    "Mozilla/5.0 (compatible; TrumpWatch/2.0; "
+    "+https://github.com/z1758327751-netizen/trump-watch)"
+)
+
+# keyword -> (Chinese tag, high importance?)
+KEYWORDS = [
+    (("tariff", "tariffs"), "关税", True),
+    (("china", "chinese", "beijing"), "中国", True),
+    (("taiwan",), "台湾", True),
+    (("iran", "tehran"), "伊朗", True),
+    (("israel", "gaza", "hamas"), "以色列/中东", True),
+    (("russia", "ukraine", "putin", "zelensky"), "俄乌", True),
+    (("north korea", "kim jong"), "朝鲜", True),
+    (("cuba", "venezuela"), "古巴/委内瑞拉", True),
+    (("nuclear",), "核", True),
+    (("strike", "strikes", "bomb", "missile", "military"), "军事行动", True),
+    (("bitcoin", "crypto", "cryptocurrency"), "加密货币", True),
+    (("federal reserve", "interest rate", "powell"), "美联储/利率", True),
+    (("oil", "energy", "gasoline"), "石油能源", False),
+    (("trade", "deal"), "贸易", False),
+    (("tax", "taxes"), "税务", False),
+    (("immigration", "border", "deport"), "移民边境", False),
+    (("election", "vote", "voting"), "选举", False),
+    (("semiconductor", "chip", "chips"), "芯片", False),
+    (("dollar", "stock market", "dow", "nasdaq"), "美元/股市", False),
+    (("executive order", "proclamation", "memorandum"), "行政命令", False),
+]
+
+WHITEHOUSE_CATEGORIES = [
+    ("/remarks/", "总统讲话"),
+    ("/presidential-actions/", "总统行政行动"),
+    ("/fact-sheets/", "情况说明书"),
+    ("/briefings-statements/", "简报与声明"),
+    ("/releases/", "白宫声明"),
+    ("/articles/", "白宫文章"),
+]
+
+
+def now_iso():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def fetch(url, headers=None, timeout=25):
+    req = urllib.request.Request(
+        url, headers={"User-Agent": USER_AGENT, **(headers or {})}
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def clean_text(raw):
+    if not raw:
+        return ""
+    text = re.sub(r"(?is)<(script|style).*?</\1>", " ", raw)
+    text = re.sub(r"(?i)<br\s*/?>", "\n", text)
+    text = re.sub(r"(?i)</p\s*>", "\n\n", text)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = unescape(text)
+    text = re.sub(r"[ \t]+", " ", text)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip()
+
+
+def parse_date(raw):
+    if not raw:
+        return ""
+    raw = raw.strip()
+    for fmt in ("%a %b %d %H:%M:%S %z %Y", "%Y-%m-%dT%H:%M:%S.%fZ",
+                "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d"):
+        try:
+            dt = datetime.strptime(raw, fmt)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt.astimezone(timezone.utc).isoformat(timespec="seconds")
+        except ValueError:
+            pass
+    try:
+        dt = parsedate_to_datetime(raw)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc).isoformat(timespec="seconds")
+    except (TypeError, ValueError):
+        return ""
+
+
+def tag_item(item):
+    haystack = (item.get("title", "") + " " + item.get("text", "")).lower()
+    tags, high = [], False
+    for words, label, is_high in KEYWORDS:
+        if any(re.search(r"\b" + re.escape(w) + r"\b", haystack) for w in words):
+            tags.append(label)
+            high = high or is_high
+    item["tags"] = tags[:6]
+    if item.get("platform") in ("x", "truth") or high:
+        item["importance"] = "high"
+    elif item.get("category_zh") in ("总统讲话", "总统行政行动"):
+        item["importance"] = "high"
+    else:
+        item["importance"] = "normal"
+    return item
+
+
+# ---------------------------------------------------------------- RSS
+
+def rss_items(raw):
+    root = ET.fromstring(raw)
+    content_ns = "{http://purl.org/rss/1.0/modules/content/}encoded"
+    items = []
+    for node in root.findall(".//item"):
+        def val(tag):
+            el = node.find(tag)
+            return (el.text or "").strip() if el is not None else ""
+
+        items.append({
+            "title": clean_text(val("title")),
+            "link": val("link"),
+            "guid": val("guid"),
+            "published": val("pubDate"),
+            "description": clean_text(val("description")),
+            "content": clean_text(val(content_ns)),
+            "categories": [
+                (c.text or "").strip() for c in node.findall("category")
+            ],
+        })
+    return items
+
+
+def collect_whitehouse():
+    items = []
+    for entry in rss_items(fetch(WHITEHOUSE_FEED)):
+        if not entry["title"] or not entry["link"]:
+            continue
+        category = next(
+            (zh for seg, zh in WHITEHOUSE_CATEGORIES if seg in entry["link"]),
+            "白宫官方消息",
+        )
+        summary = entry["description"] or entry["content"]
+        items.append(tag_item({
+            "id": entry["guid"] or entry["link"],
+            "platform": "whitehouse",
+            "source_label": "白宫官网",
+            "author": "The White House",
+            "title": entry["title"],
+            "text": summary[:1200],
+            "link": entry["link"],
+            "published_at": parse_date(entry["published"]),
+            "category_zh": category,
+            "via": "whitehouse-rss",
+        }))
+    return items
+
+
+def collect_trumpfm(feed_url, platform):
+    """trump.fm archive RSS for X / Truth Social posts."""
+    items = []
+    for entry in rss_items(fetch(feed_url)):
+        link = entry["link"] or entry["guid"]
+        match = re.search(r"/post/(?:x|truth)_(\d+)", link)
+        post_id = match.group(1) if match else (entry["guid"] or link)
+        # Description usually carries the full text; the title is truncated.
+        text = entry["content"] or entry["description"] or entry["title"]
+        if len(entry["title"]) > len(text):
+            text = entry["title"]
+        if not text:
+            continue
+        if platform == "x":
+            original = f"https://x.com/{HANDLE}/status/{post_id}"
+            label, category = "X · @realDonaldTrump", "X 发言"
+        else:
+            original = link  # archive page; Truth permalink id is not exposed
+            label, category = "Truth Social · @realDonaldTrump", "Truth 发言"
+        items.append(tag_item({
+            "id": f"{platform}:{post_id}",
+            "platform": platform,
+            "source_label": label,
+            "author": "Donald J. Trump",
+            "title": "",
+            "text": text[:4000],
+            "link": original,
+            "archive_link": link,
+            "published_at": parse_date(entry["published"]),
+            "category_zh": category,
+            "is_repost": text.startswith("RT @"),
+            "via": "trumpfm-rss",
+        }))
+    return items
+
+
+# ------------------------------------------------------------------ X
+
+def _syndication_tweets(node, found):
+    if isinstance(node, dict):
+        if node.get("id_str") and (node.get("full_text") or node.get("text")) \
+                and node.get("created_at"):
+            found[node["id_str"]] = node
+        for value in node.values():
+            _syndication_tweets(value, found)
+    elif isinstance(node, list):
+        for value in node:
+            _syndication_tweets(value, found)
+
+
+def collect_x_syndication():
+    html = fetch(X_SYNDICATION).decode("utf-8", "replace")
+    match = re.search(
+        r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S
+    )
+    if not match:
+        raise ValueError("embed timeline JSON not found (layout changed?)")
+    found = {}
+    _syndication_tweets(json.loads(match.group(1)), found)
+
+    items = []
+    for tweet in found.values():
+        user = tweet.get("user") or {}
+        if (user.get("screen_name") or "").lower() != HANDLE.lower():
+            continue  # quoted/other authors embedded in the payload
+        retweeted = tweet.get("retweeted_status") or {}
+        is_repost = bool(retweeted)
+        source = retweeted if is_repost else tweet
+        text = clean_text(source.get("full_text") or source.get("text") or "")
+        if is_repost:
+            author = (retweeted.get("user") or {}).get("screen_name", "")
+            text = f"RT @{author}: {text}" if author else "RT: " + text
+        if not text:
+            continue
+        media = []
+        entities = source.get("extended_entities") or source.get("entities") or {}
+        for m in entities.get("media") or []:
+            if m.get("media_url_https"):
+                media.append(m["media_url_https"])
+        items.append(tag_item({
+            "id": f"x:{tweet['id_str']}",
+            "platform": "x",
+            "source_label": "X · @realDonaldTrump",
+            "author": "Donald J. Trump",
+            "title": "",
+            "text": text[:4000],
+            "link": f"https://x.com/{HANDLE}/status/{tweet['id_str']}",
+            "published_at": parse_date(tweet["created_at"]),
+            "category_zh": "X 发言",
+            "is_repost": is_repost,
+            "metrics": {
+                "likes": tweet.get("favorite_count"),
+                "reposts": tweet.get("retweet_count"),
+                "replies": tweet.get("reply_count"),
+            },
+            "media": media[:4],
+            "via": "x-embed",
+        }))
+    if not items:
+        raise ValueError("embed timeline returned no posts for @" + HANDLE)
+    return items
+
+
+def collect_x_official(token, state):
+    """Official X API v2. Returns (items, new_state)."""
+    headers = {"Authorization": f"Bearer {token}"}
+    user_id = state.get("x_user_id")
+    if not user_id:
+        data = json.loads(fetch(
+            f"{X_API}/users/by/username/{HANDLE}", headers))
+        user_id = data["data"]["id"]
+        state["x_user_id"] = user_id
+
+    params = {
+        "max_results": "20",
+        "exclude": "replies",
+        "tweet.fields": "created_at,public_metrics,referenced_tweets,note_tweet",
+    }
+    if state.get("x_since_id"):
+        params["since_id"] = state["x_since_id"]
+    url = f"{X_API}/users/{user_id}/tweets?" + urllib.parse.urlencode(params)
+    data = json.loads(fetch(url, headers))
+
+    items = []
+    for tweet in data.get("data") or []:
+        note = (tweet.get("note_tweet") or {}).get("text")
+        text = clean_text(note or tweet.get("text") or "")
+        if not text:
+            continue
+        refs = tweet.get("referenced_tweets") or []
+        metrics = tweet.get("public_metrics") or {}
+        items.append(tag_item({
+            "id": f"x:{tweet['id']}",
+            "platform": "x",
+            "source_label": "X · @realDonaldTrump",
+            "author": "Donald J. Trump",
+            "title": "",
+            "text": text[:8000],
+            "link": f"https://x.com/{HANDLE}/status/{tweet['id']}",
+            "published_at": parse_date(tweet.get("created_at", "")),
+            "category_zh": "X 发言",
+            "is_repost": any(r.get("type") == "retweeted" for r in refs),
+            "metrics": {
+                "likes": metrics.get("like_count"),
+                "reposts": metrics.get("retweet_count"),
+                "replies": metrics.get("reply_count"),
+                "views": metrics.get("impression_count"),
+            },
+            "via": "x-api",
+        }))
+    if items:
+        newest = max(int(i["id"].split(":")[1]) for i in items)
+        state["x_since_id"] = str(newest)
+    return items
+
+
+def collect_x(state):
+    """Layered X collection. Returns (items, mode, errors)."""
+    items, errors, modes = [], [], []
+    token = os.environ.get("X_BEARER_TOKEN", "").strip()
+    if token:
+        try:
+            items += collect_x_official(token, state)
+            modes.append("official-api")
+        except Exception as exc:  # fall through to free sources
+            errors.append(f"x-api: {type(exc).__name__}: {exc}"[:200])
+    if not modes:  # no token, or official API failed
+        try:
+            items += collect_x_syndication()
+            modes.append("embed")
+        except Exception as exc:
+            errors.append(f"x-embed: {type(exc).__name__}: {exc}"[:200])
+        try:
+            items += collect_trumpfm(TRUMPFM_X_RSS, "x")
+            modes.append("archive-rss")
+        except Exception as exc:
+            errors.append(f"trumpfm-x: {type(exc).__name__}: {exc}"[:200])
+    if not items and errors:
+        raise RuntimeError("; ".join(errors))
+    return items, "+".join(modes), errors
+
+
+# -------------------------------------------------------------- merging
+
+VIA_RANK = {"x-api": 3, "x-embed": 2, "trumpfm-rss": 1, "whitehouse-rss": 2}
+
+
+def merge(old_items, new_items, cap):
+    merged = {}
+    for item in list(old_items) + list(new_items):
+        key = item.get("id") or item.get("link")
+        if not key:
+            continue
+        current = merged.get(key)
+        if current is None:
+            merged[key] = item
+            continue
+        new_rank = VIA_RANK.get(item.get("via"), 0)
+        old_rank = VIA_RANK.get(current.get("via"), 0)
+        if new_rank > old_rank or (
+            new_rank == old_rank
+            and len(item.get("text", "")) > len(current.get("text", ""))
+        ):
+            # Keep any fields the better copy lacks (e.g. archive link).
+            merged[key] = {**current, **item}
+    ordered = sorted(
+        merged.values(),
+        key=lambda i: i.get("published_at") or "",
+        reverse=True,
+    )
+    return ordered[:cap]
+
+
+def load_previous():
+    try:
+        data = json.loads(OUT.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}, [], [], {}
+    # v1 schema: items were White House entries with title_en/summary.
+    whitehouse = []
+    for item in data.get("items") or []:
+        if item.get("platform") == "whitehouse" or "title_en" in item:
+            if "title_en" in item and "title" not in item:
+                item = {
+                    "id": item.get("link", ""),
+                    "platform": "whitehouse",
+                    "source_label": "白宫官网",
+                    "author": "The White House",
+                    "title": item.get("title_en", ""),
+                    "text": item.get("summary", ""),
+                    "link": item.get("link", ""),
+                    "published_at": parse_date(item.get("published", "")),
+                    "category_zh": item.get("category", "白宫官方消息"),
+                    "via": "whitehouse-rss",
+                }
+                tag_item(item)
+            whitehouse.append(item)
+    return data, whitehouse, data.get("posts") or [], data.get("state") or {}
+
+
+def source_status(ok, mode, items, error=""):
+    latest = max((i.get("published_at") or "" for i in items), default="")
+    return {
+        "ok": ok,
+        "mode": mode,
+        "count": len(items),
+        "latest_published_at": latest,
+        "error": error,
+    }
+
+
+def main():
+    previous, old_whitehouse, old_posts, state = load_previous()
+    old_x = [p for p in old_posts if p.get("platform") == "x"]
+    old_truth = [p for p in old_posts if p.get("platform") == "truth"]
+    sources = {}
+
+    try:
+        whitehouse = merge(old_whitehouse, collect_whitehouse(), MAX_WHITEHOUSE)
+        sources["whitehouse"] = source_status(True, "official-rss", whitehouse)
+    except Exception as exc:
+        whitehouse = old_whitehouse
+        sources["whitehouse"] = source_status(
+            False, "official-rss", whitehouse,
+            f"{type(exc).__name__}: {exc}"[:200])
+
+    try:
+        new_x, mode, errors = collect_x(state)
+        x_posts = merge(old_x, new_x, MAX_POSTS)
+        sources["x"] = source_status(True, mode, x_posts, "; ".join(errors))
+    except Exception as exc:
+        x_posts = old_x
+        sources["x"] = source_status(
+            False, "unavailable", x_posts, str(exc)[:300])
+
+    try:
+        truth_posts = merge(
+            old_truth, collect_trumpfm(TRUMPFM_TRUTH_RSS, "truth"), MAX_POSTS)
+        sources["truth"] = source_status(True, "archive-rss", truth_posts)
+    except Exception as exc:
+        truth_posts = old_truth
+        sources["truth"] = source_status(
+            False, "archive-rss", truth_posts,
+            f"{type(exc).__name__}: {exc}"[:200])
+
+    posts = merge([], x_posts + truth_posts, MAX_POSTS)
+    payload = {
+        "source": "whitehouse.gov/news/feed + X @realDonaldTrump "
+                  "+ Truth Social @realDonaldTrump (archive mirror)",
+        "updated_at": previous.get("updated_at"),
+        "sources": sources,
+        "state": state,
+        "items": whitehouse,
+        "posts": posts,
+    }
+
+    def canonical(data):
+        clone = {k: v for k, v in data.items() if k != "updated_at"}
+        return json.dumps(clone, ensure_ascii=False, sort_keys=True)
+
+    if canonical(payload) == canonical(previous) and OUT.exists():
+        print("No content change; data file left untouched.")
+    else:
+        payload["updated_at"] = now_iso()
+        OUT.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        print(f"Wrote {OUT.name}: {len(whitehouse)} White House items, "
+              f"{len(posts)} X/Truth posts.")
+
+    for name, status in sources.items():
+        print(f"  {name}: ok={status['ok']} mode={status['mode']} "
+              f"count={status['count']} latest={status['latest_published_at']}"
+              + (f" error={status['error']}" if status["error"] else ""))
+    # Fail the job only if every source failed AND we have no data at all,
+    # so a single flaky source does not turn the workflow red.
+    if not any(s["ok"] for s in sources.values()) and not (whitehouse or posts):
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

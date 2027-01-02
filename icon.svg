@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0b1220"/>
+  <rect x="56" y="96" width="400" height="34" rx="17" fill="#b22234"/>
+  <rect x="56" y="158" width="400" height="34" rx="17" fill="#eef4ff"/>
+  <rect x="56" y="220" width="400" height="34" rx="17" fill="#b22234"/>
+  <rect x="56" y="282" width="400" height="34" rx="17" fill="#eef4ff"/>
+  <rect x="56" y="344" width="400" height="34" rx="17" fill="#b22234"/>
+  <circle cx="256" cy="256" r="118" fill="#101827" stroke="#78a9ff" stroke-width="10"/>
+  <text x="256" y="302" font-family="Arial, Helvetica, sans-serif" font-size="128" font-weight="700" fill="#eef4ff" text-anchor="middle">TW</text>
+</svg>

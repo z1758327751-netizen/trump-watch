@@ -1,9 +1,1 @@
-{
-  "name": "Trump Watch",
-  "short_name": "Trump Watch",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0b1220",
-  "theme_color": "#101827",
-  "lang": "zh-CN"
-}
+{"background_color":"#0b1220","description":"特朗普发言追踪：X + Truth Social + 白宫","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"./icon.svg","type":"image/svg+xml"}],"lang":"zh-CN","name":"Trump Watch","scope":"./","short_name":"Trump Watch","start_url":"./index.html","theme_color":"#101827"}

@@ -1,6 +1,6 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T19:23:45+00:00",
+  "updated_at": "2027-01-02T20:02:07+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
@@ -25,11 +25,11 @@
     },
     "translation": {
       "ok": true,
-      "mode": "placeholder",
-      "count": 154,
-      "pending": 1,
+      "mode": "google",
+      "count": 155,
+      "pending": 0,
       "latest_published_at": "",
-      "error": "google: HTTPError: HTTP Error 429: Too Many Requests; mymemory: HTTPError: HTTP Error 429: Too Many Requests"
+      "error": ""
     }
   },
   "state": {},
@@ -49,7 +49,10 @@
         "伊朗",
         "军事行动"
       ],
-      "importance": "high"
+      "importance": "high",
+      "title_zh": "ICYMI：特朗普总统对伊朗恐怖政权发动大规模打击，誓言粉碎针对美国的圣战分子\n领导者",
+      "text_zh": "昨晚，关于唐纳德·J.\n根据特朗普的命令，美国军方对伊朗伊斯兰共和国发动了大规模毁灭性打击，以瓦解和摧毁这个世界主要恐怖支持国家的威胁。\n47 年来，嗜血的伊朗政权屠杀了美国人，并在全球范围内制造了恐怖。\n现在，新[...]\n ICYMI 帖子：特朗普总统对伊朗恐怖政权发动大规模打击，誓言粉碎针对美国的圣战分子\n领导人首先出现在白宫。",
+      "translated_via": "google"
     },
     {
       "id": "https://www.whitehouse.gov/?p=59551",

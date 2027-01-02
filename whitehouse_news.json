@@ -1,6 +1,6 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T16:56:05+00:00",
+  "updated_at": "2027-01-02T17:59:36+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
@@ -19,14 +19,14 @@
     "truth": {
       "ok": true,
       "mode": "archive-rss",
-      "count": 50,
-      "latest_published_at": "2027-01-02T08:23:27+00:00",
+      "count": 51,
+      "latest_published_at": "2027-01-02T17:29:03+00:00",
       "error": ""
     },
     "translation": {
       "ok": true,
-      "mode": "none",
-      "count": 152,
+      "mode": "google",
+      "count": 153,
       "pending": 0,
       "latest_published_at": "",
       "error": ""
@@ -611,6 +611,28 @@
     }
   ],
   "posts": [
+    {
+      "id": "truth:https://trump.fm/post/ts_117893427611655521",
+      "platform": "truth",
+      "source_label": "Truth Social · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals. The Ayatollah was the single individual most responsible for Iran’s growing campaign of violence, repression, terrorism, assassination, lethal plotting, mass murder, and programs to develop Chemical, Biological, and Nuclear Weapons, in all cases to target Americans and High Ranking American Officials. His death is a colossal Military Victory, and a WIN for the World. It is, by far, the Biggest, and Most Important, Moment of the War. Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "link": "https://trump.fm/post/ts_117893427611655521",
+      "archive_link": "https://trump.fm/post/ts_117893427611655521",
+      "published_at": "2027-01-02T17:29:03+00:00",
+      "category_zh": "Truth 发言",
+      "is_repost": false,
+      "via": "trumpfm-rss",
+      "tags": [
+        "伊朗",
+        "核",
+        "军事行动"
+      ],
+      "importance": "high",
+      "text_zh": "阿亚图拉莫吉塔巴·哈梅内伊和他手下的许多最高级别的将军都已去世。\n阿亚图拉是对伊朗日益增长的暴力、镇压、恐怖主义、暗杀、致命阴谋、大规模谋杀以及发展化学、生物和核武器计划负有最大责任的个人，所有这些活动都是针对美国人和美国高级官员。\n他的死是一次巨大的军事胜利，也是世界的胜利。\n迄今为止，这是战争中最重要、最重要的时刻。\n感谢您对此事的关注。\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google"
+    },
     {
       "id": "truth:https://trump.fm/post/ts_117891282224988113",
       "platform": "truth",

@@ -1,12 +1,12 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T15:51:08+00:00",
+  "updated_at": "2027-01-02T16:20:04+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
       "mode": "official-rss",
-      "count": 30,
-      "latest_published_at": "2027-01-01T17:47:47+00:00",
+      "count": 31,
+      "latest_published_at": "2027-01-02T15:51:58+00:00",
       "error": ""
     },
     "x": {
@@ -25,8 +25,8 @@
     },
     "translation": {
       "ok": true,
-      "mode": "none",
-      "count": 151,
+      "mode": "mymemory",
+      "count": 152,
       "pending": 0,
       "latest_published_at": "",
       "error": ""
@@ -34,6 +34,25 @@
   },
   "state": {},
   "items": [
+    {
+      "id": "https://www.whitehouse.gov/?p=59551",
+      "platform": "whitehouse",
+      "source_label": "白宫官网",
+      "author": "The White House",
+      "title": "Fact Sheet: President Trump Authorizes Decisive Military Action in Response to Iranian Threats",
+      "text": "PRESIDENT TRUMP TAKES DECISIVE MILITARY ACTION AGAINST THE RADICAL ISLAMIC IRANIAN REGIME, DECLASSIFYING INTELLIGENCE REVEALING EXTENSIVE IRANIAN ASSASSINATION CAMPAIGN TARGETING AMERICANS AND PLANS TO DEPLOY CHEMICAL AND BIOLOGICAL WEAPONS: The Iranian regime has continued to expand its destabilizing activities and threaten American interests, regional security, and international commerce.The regime’s increasingly brazen targeting of U.S. officials, innocent Americans, and those of our […]\n\n The post Fact Sheet: President Trump Authorizes Decisive Military Action in Response to Iranian Threats appeared first on The White House .",
+      "link": "https://www.whitehouse.gov/fact-sheets/2027/01/fact-sheet-president-trump-authorizes-decisive-military-action-in-response-to-iranian-threats/",
+      "published_at": "2027-01-02T15:51:58+00:00",
+      "category_zh": "情况说明书",
+      "via": "whitehouse-rss",
+      "tags": [
+        "军事行动"
+      ],
+      "importance": "high",
+      "title_zh": "情况说明：特朗普总统授权采取果断军事行动，以应对伊朗的威胁",
+      "text_zh": "特朗普总统对激进的伊朗伊斯兰政权采取果断军事行动，解密情报，揭露伊朗针对美国人的大规模暗杀行动，以及部署化学和生物武器的计划：伊朗政权持续扩大其破坏稳定的活动，威胁美国利益、地区安全和国际贸易。该政权日益 公然针对美国\n官员、无辜的美国人和我们的[…]\n 文章《情况说明：特朗普总统授权采取果断军事行动以应对伊朗威胁》最初发布于白宫网站。",
+      "translated_via": "mymemory"
+    },
     {
       "id": "https://www.whitehouse.gov/?p=59528",
       "platform": "whitehouse",

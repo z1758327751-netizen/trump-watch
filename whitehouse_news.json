@@ -1,6 +1,6 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T20:31:25+00:00",
+  "updated_at": "2027-01-02T21:03:17+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
@@ -19,14 +19,14 @@
     "truth": {
       "ok": true,
       "mode": "archive-rss",
-      "count": 52,
-      "latest_published_at": "2027-01-02T18:47:05+00:00",
+      "count": 53,
+      "latest_published_at": "2027-01-02T20:41:52+00:00",
       "error": ""
     },
     "translation": {
       "ok": true,
-      "mode": "none",
-      "count": 155,
+      "mode": "mymemory",
+      "count": 156,
       "pending": 0,
       "latest_published_at": "",
       "error": ""
@@ -631,6 +631,24 @@
     }
   ],
   "posts": [
+    {
+      "id": "truth:https://trump.fm/post/ts_117894185768269858",
+      "platform": "truth",
+      "source_label": "Truth Social · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "Wow. Thanks Hillary!!! President DJT",
+      "link": "https://trump.fm/post/ts_117894185768269858",
+      "archive_link": "https://trump.fm/post/ts_117894185768269858",
+      "published_at": "2027-01-02T20:41:52+00:00",
+      "category_zh": "Truth 发言",
+      "is_repost": false,
+      "via": "trumpfm-rss",
+      "tags": [],
+      "importance": "high",
+      "text_zh": "哇。\n谢谢你，希拉里！！！\nDJT总统",
+      "translated_via": "mymemory"
+    },
     {
       "id": "truth:https://trump.fm/post/ts_117893734407050714",
       "platform": "truth",

@@ -1,12 +1,12 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T18:39:57+00:00",
+  "updated_at": "2027-01-02T19:23:45+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
       "mode": "official-rss",
-      "count": 31,
-      "latest_published_at": "2027-01-02T15:51:58+00:00",
+      "count": 32,
+      "latest_published_at": "2027-01-02T19:07:02+00:00",
       "error": ""
     },
     "x": {
@@ -19,21 +19,38 @@
     "truth": {
       "ok": true,
       "mode": "archive-rss",
-      "count": 51,
-      "latest_published_at": "2027-01-02T17:29:03+00:00",
+      "count": 52,
+      "latest_published_at": "2027-01-02T18:47:05+00:00",
       "error": ""
     },
     "translation": {
       "ok": true,
-      "mode": "none",
-      "count": 153,
-      "pending": 0,
+      "mode": "placeholder",
+      "count": 154,
+      "pending": 1,
       "latest_published_at": "",
-      "error": ""
+      "error": "google: HTTPError: HTTP Error 429: Too Many Requests; mymemory: HTTPError: HTTP Error 429: Too Many Requests"
     }
   },
   "state": {},
   "items": [
+    {
+      "id": "https://www.whitehouse.gov/?p=59562",
+      "platform": "whitehouse",
+      "source_label": "白宫官网",
+      "author": "The White House",
+      "title": "ICYMI: President Trump Launches Massive Strikes on Iran’s Terror Regime, Vows to Crush the Jihadists Targeting U.S. Leaders",
+      "text": "Last night, on President Donald J. Trump’s orders, the United States military launched massive and devastating strikes on the Islamic Republic of Iran to dismantle and demolish the threat from the world’s leading state sponsor of terror. For 47 years, the bloodthirsty Iranian regime has murdered Americans and unleashed terror across the globe. Now, newly […]\n\n The post ICYMI: President Trump Launches Massive Strikes on Iran’s Terror Regime, Vows to Crush the Jihadists Targeting U.S. Leaders appeared first on The White House .",
+      "link": "https://www.whitehouse.gov/releases/2027/01/icymi-president-trump-launches-massive-strikes-on-irans-terror-regime-vows-to-crush-the-jihadists-targeting-u-s-leaders/",
+      "published_at": "2027-01-02T19:07:02+00:00",
+      "category_zh": "白宫声明",
+      "via": "whitehouse-rss",
+      "tags": [
+        "伊朗",
+        "军事行动"
+      ],
+      "importance": "high"
+    },
     {
       "id": "https://www.whitehouse.gov/?p=59551",
       "platform": "whitehouse",
@@ -611,6 +628,24 @@
     }
   ],
   "posts": [
+    {
+      "id": "truth:https://trump.fm/post/ts_117893734407050714",
+      "platform": "truth",
+      "source_label": "Truth Social · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "Post from Truth Social",
+      "link": "https://trump.fm/post/ts_117893734407050714",
+      "archive_link": "https://trump.fm/post/ts_117893734407050714",
+      "published_at": "2027-01-02T18:47:05+00:00",
+      "category_zh": "Truth 发言",
+      "is_repost": false,
+      "via": "trumpfm-rss",
+      "tags": [],
+      "importance": "high",
+      "text_zh": "（无文字内容，可能是图片或视频帖）",
+      "translated_via": "placeholder"
+    },
     {
       "id": "truth:https://trump.fm/post/ts_117893427611655521",
       "platform": "truth",

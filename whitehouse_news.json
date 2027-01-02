@@ -1,6 +1,6 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T20:02:07+00:00",
+  "updated_at": "2027-01-02T20:31:25+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
@@ -25,7 +25,7 @@
     },
     "translation": {
       "ok": true,
-      "mode": "google",
+      "mode": "none",
       "count": 155,
       "pending": 0,
       "latest_published_at": "",

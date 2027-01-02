@@ -21,6 +21,11 @@ data file:
      to X as screenshots, so X alone would miss/delay them.
 
 Design rules:
+  * Titles and bodies are machine-translated to Chinese once and
+    cached in the data file (title_zh / text_zh): DeepL if a
+    DEEPL_API_KEY secret is set, else Google's keyless translate
+    endpoint, else the documented free MyMemory API. Newest items
+    are translated first; the backfill progresses every run.
   * A failing source never wipes previously collected data.
   * Items are merged/deduped and accumulated (caps below), so the
     page keeps history even when a feed only exposes recent items.
@@ -32,6 +37,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -389,6 +395,154 @@ def collect_x(state):
     return items, "+".join(modes), errors
 
 
+# ----------------------------------------------------------- translation
+
+MAX_TRANSLATE_ITEMS_PER_RUN = 80
+MAX_TRANSLATE_CHARS_PER_RUN = 40000
+
+
+def _chunks(text, limit=1200):
+    """Split text into <=limit-char chunks on paragraph/sentence bounds."""
+    chunks, current = [], ""
+    for paragraph in text.split("\n"):
+        pieces = re.split(r"(?<=[.!?])\s+", paragraph) if paragraph else [""]
+        for piece in pieces:
+            while len(piece) > limit:
+                cut = piece.rfind(" ", 0, limit) or limit
+                chunks.append(piece[:cut])
+                piece = piece[cut:].strip()
+            candidate = (current + "\n" + piece).strip("\n") if current else piece
+            if len(candidate) > limit and current:
+                chunks.append(current)
+                current = piece
+            else:
+                current = candidate
+    if current.strip():
+        chunks.append(current)
+    return [c for c in chunks if c.strip()]
+
+
+def _translate_google(chunk):
+    url = "https://translate.googleapis.com/translate_a/single?" + \
+        urllib.parse.urlencode({
+            "client": "gtx", "sl": "en", "tl": "zh-CN", "dt": "t", "q": chunk,
+        })
+    data = json.loads(fetch(url).decode("utf-8", "replace"))
+    return "".join(part[0] for part in data[0] if part and part[0])
+
+
+def _translate_mymemory(chunk):
+    # Documented free API; ~500 bytes per lookup, daily quota per IP.
+    out = []
+    for piece in _chunks(chunk, limit=420):
+        url = "https://api.mymemory.translated.net/get?" + \
+            urllib.parse.urlencode({"q": piece, "langpair": "en|zh-CN"})
+        data = json.loads(fetch(url).decode("utf-8", "replace"))
+        translated = (data.get("responseData") or {}).get("translatedText", "")
+        if str(data.get("responseStatus")) != "200" or \
+                "QUERY LENGTH LIMIT" in translated or \
+                "YOU USED ALL AVAILABLE FREE TRANSLATIONS" in translated:
+            raise RuntimeError("MyMemory quota/limit: " + translated[:120])
+        out.append(translated)
+    return " ".join(out)
+
+
+def _translate_deepl(chunk, key):
+    host = "api-free.deepl.com" if key.endswith(":fx") else "api.deepl.com"
+    body = urllib.parse.urlencode({
+        "text": chunk, "source_lang": "EN", "target_lang": "ZH",
+    }).encode()
+    req = urllib.request.Request(
+        f"https://{host}/v2/translate", data=body,
+        headers={"User-Agent": USER_AGENT,
+                 "Authorization": f"DeepL-Auth-Key {key}"},
+    )
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        data = json.loads(resp.read().decode("utf-8", "replace"))
+    return data["translations"][0]["text"]
+
+
+def translate_text(text):
+    """Returns (chinese_text, provider). Raises if every provider fails."""
+    text = text.strip()
+    if not text:
+        return "", ""
+    if text == "Post from Truth Social":
+        return "（无文字内容，可能是图片或视频帖）", "placeholder"
+    if re.fullmatch(r"(https?://\S+|pic\.twitter\.com/\S+)", text):
+        return text, "placeholder"
+    cjk = len(re.findall(r"[一-鿿]", text))
+    if cjk > len(text) * 0.3:
+        return text, "already-zh"
+
+    deepl_key = os.environ.get("DEEPL_API_KEY", "").strip()
+    providers = []
+    if deepl_key:
+        providers.append(("deepl", lambda c: _translate_deepl(c, deepl_key)))
+    providers.append(("google", _translate_google))
+    providers.append(("mymemory", _translate_mymemory))
+
+    errors = []
+    for name, provider in providers:
+        try:
+            translated = "\n".join(
+                provider(chunk) for chunk in _chunks(text))
+            if translated.strip():
+                return translated.strip(), name
+            errors.append(f"{name}: empty result")
+        except Exception as exc:
+            errors.append(f"{name}: {type(exc).__name__}: {exc}"[:160])
+    raise RuntimeError("; ".join(errors))
+
+
+def translate_items(items):
+    """Translate untranslated items, newest first. Returns status dict."""
+    pending = [
+        item for item in items
+        if (item.get("title") and not item.get("title_zh"))
+        or (item.get("text") and not item.get("text_zh"))
+    ]
+    pending.sort(key=lambda i: i.get("published_at") or "", reverse=True)
+
+    done, chars, failures, providers, last_error = 0, 0, 0, set(), ""
+    for item in pending:
+        if done >= MAX_TRANSLATE_ITEMS_PER_RUN or \
+                chars >= MAX_TRANSLATE_CHARS_PER_RUN:
+            break
+        try:
+            if item.get("title") and not item.get("title_zh"):
+                item["title_zh"], provider = translate_text(item["title"])
+                providers.add(provider)
+                chars += len(item["title"])
+            if item.get("text") and not item.get("text_zh"):
+                item["text_zh"], provider = translate_text(item["text"])
+                providers.add(provider)
+                chars += len(item["text"])
+            item["translated_via"] = "+".join(sorted(providers))
+            done += 1
+            failures = 0
+            time.sleep(0.15)  # be gentle with the free endpoints
+        except Exception as exc:
+            failures += 1
+            last_error = str(exc)[:300]
+            if failures >= 3:
+                break
+
+    remaining = sum(
+        1 for item in items
+        if (item.get("title") and not item.get("title_zh"))
+        or (item.get("text") and not item.get("text_zh"))
+    )
+    return {
+        "ok": failures == 0 or done > 0,
+        "mode": "+".join(sorted(providers)) or "none",
+        "count": len(items) - remaining,
+        "pending": remaining,
+        "latest_published_at": "",
+        "error": last_error if remaining else "",
+    }
+
+
 # -------------------------------------------------------------- merging
 
 VIA_RANK = {"x-api": 3, "x-embed": 2, "trumpfm-rss": 1, "whitehouse-rss": 2}
@@ -410,8 +564,15 @@ def merge(old_items, new_items, cap):
             new_rank == old_rank
             and len(item.get("text", "")) > len(current.get("text", ""))
         ):
-            # Keep any fields the better copy lacks (e.g. archive link).
-            merged[key] = {**current, **item}
+            # Keep any fields the better copy lacks (e.g. archive link,
+            # cached translation). If the text materially changed, drop
+            # the stale translation so it gets retranslated.
+            combined = {**current, **item}
+            old_text, new_text = current.get("text", ""), item.get("text", "")
+            if old_text and new_text and old_text != new_text and \
+                    abs(len(new_text) - len(old_text)) > 0.2 * len(old_text):
+                combined.pop("text_zh", None)
+            merged[key] = combined
     ordered = sorted(
         merged.values(),
         key=lambda i: i.get("published_at") or "",
@@ -493,6 +654,7 @@ def main():
             f"{type(exc).__name__}: {exc}"[:200])
 
     posts = merge([], x_posts + truth_posts, MAX_POSTS)
+    sources["translation"] = translate_items(whitehouse + posts)
     payload = {
         "source": "whitehouse.gov/news/feed + X @realDonaldTrump "
                   "+ Truth Social @realDonaldTrump (archive mirror)",
@@ -524,7 +686,9 @@ def main():
               + (f" error={status['error']}" if status["error"] else ""))
     # Fail the job only if every source failed AND we have no data at all,
     # so a single flaky source does not turn the workflow red.
-    if not any(s["ok"] for s in sources.values()) and not (whitehouse or posts):
+    collectors_ok = any(
+        sources[name]["ok"] for name in ("whitehouse", "x", "truth"))
+    if not collectors_ok and not (whitehouse or posts):
         return 1
     return 0
 

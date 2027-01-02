@@ -92,6 +92,48 @@ class TestParsers(unittest.TestCase):
         self.assertEqual(len(merged), 1)
         self.assertEqual(merged[0]["text"], "the full text")
 
+    def test_translate_google_parsing(self):
+        payload = json.dumps([[["我们将对中国加征关税。", "We will tariff China."]]])
+        with patch.object(collector, "fetch", return_value=payload.encode()):
+            text, provider = collector.translate_text("We will tariff China.")
+        self.assertEqual(text, "我们将对中国加征关税。")
+        self.assertEqual(provider, "google")
+
+    def test_translate_falls_back_to_mymemory(self):
+        def fake_fetch(url, headers=None, timeout=25):
+            if "googleapis" in url:
+                raise OSError("blocked")
+            return json.dumps({
+                "responseStatus": "200",
+                "responseData": {"translatedText": "你好世界"},
+            }).encode()
+        with patch.object(collector, "fetch", side_effect=fake_fetch):
+            text, provider = collector.translate_text("Hello world")
+        self.assertEqual((text, provider), ("你好世界", "mymemory"))
+
+    def test_translate_items_caches_and_skips(self):
+        items = [
+            {"title": "Tariffs", "text": "Hello",
+             "published_at": "2027-01-02T00:00:00+00:00"},
+            {"title": "", "text": "Post from Truth Social",
+             "published_at": "2027-01-01T00:00:00+00:00"},
+            {"title": "Done", "title_zh": "已译", "text": "Done",
+             "text_zh": "已译", "published_at": "2026-12-31T00:00:00+00:00"},
+        ]
+        with patch.object(collector, "translate_text",
+                          side_effect=lambda t: ("译:" + t, "google")):
+            status = collector.translate_items(items)
+        self.assertEqual(items[0]["text_zh"], "译:Hello")
+        self.assertEqual(items[0]["title_zh"], "译:Tariffs")
+        self.assertEqual(status["pending"], 0)
+        self.assertEqual(status["count"], 3)
+
+    def test_chunks_respect_limit(self):
+        text = " ".join(["word"] * 600)
+        chunks = collector._chunks(text, limit=200)
+        self.assertTrue(all(len(c) <= 200 for c in chunks))
+        self.assertGreater(len(chunks), 1)
+
     def test_parse_dates(self):
         self.assertEqual(
             collector.parse_date("Fri, 01 Jan 2027 17:47:47 +0000"),

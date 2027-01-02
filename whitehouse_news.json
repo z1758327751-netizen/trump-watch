@@ -1,6 +1,6 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T11:34:18+00:00",
+  "updated_at": "2027-01-02T15:51:08+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
@@ -11,10 +11,10 @@
     },
     "x": {
       "ok": true,
-      "mode": "archive-rss",
+      "mode": "embed+archive-rss",
       "count": 71,
       "latest_published_at": "2027-01-01T23:23:52+00:00",
-      "error": "x-embed: HTTPError: HTTP Error 429: Too Many Requests"
+      "error": ""
     },
     "truth": {
       "ok": true,

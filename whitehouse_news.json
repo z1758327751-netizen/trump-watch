@@ -1,6 +1,6 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T21:03:17+00:00",
+  "updated_at": "2027-01-02T21:32:05+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
@@ -19,14 +19,14 @@
     "truth": {
       "ok": true,
       "mode": "archive-rss",
-      "count": 53,
-      "latest_published_at": "2027-01-02T20:41:52+00:00",
+      "count": 54,
+      "latest_published_at": "2027-01-02T21:19:31+00:00",
       "error": ""
     },
     "translation": {
       "ok": true,
       "mode": "mymemory",
-      "count": 156,
+      "count": 157,
       "pending": 0,
       "latest_published_at": "",
       "error": ""
@@ -631,6 +631,24 @@
     }
   ],
   "posts": [
+    {
+      "id": "truth:https://trump.fm/post/ts_117894333794220629",
+      "platform": "truth",
+      "source_label": "Truth Social · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "I had a great meeting with Cliff Holtz, President and CEO of the American Red Cross, to discuss not only the Red Cross Building, in Washington, D.C., but all of the wonderful things done by these very dedicated, hardworking people. Cliff has done an outstanding job. The Building itself, which was considered to be used as an extension of the White House Campus, should absolutely remain firmly in the hands of the Red Cross, and it will. It is their identity, well maintained, and perfect for them, especially with all of the many donors who think of it as home. Additionally, the Blood Donation Center, and every other aspect of the Building, cannot be duplicated anywhere else, and nor should it be, not even for a White House Campus expansion, which has many other alternatives. Thank you to Cliff Holtz, and all of the people at the Red Cross, for your service. Keep up the great work! Also, thank you to Ed Forst, the Administrator of the GSA, for not only the fantastic job he is doing, but for further solidifying the unity of the Red Cross and its great and iconic home! President DONALD J. TRUMP",
+      "link": "https://trump.fm/post/ts_117894333794220629",
+      "archive_link": "https://trump.fm/post/ts_117894333794220629",
+      "published_at": "2027-01-02T21:19:31+00:00",
+      "category_zh": "Truth 发言",
+      "is_repost": false,
+      "via": "trumpfm-rss",
+      "tags": [],
+      "importance": "high",
+      "text_zh": "我和美国红十字会总裁兼首席执行官Cliff Holtz进行了一次愉快的会晤，不仅讨论了位于华盛顿特区的红十字会大楼，还谈到了这些非常敬业、勤奋的人所做的所有了不起的事情。\nCliff的工作非常出色。 这栋大楼本身曾被考虑用作白宫校园的扩建部分，但它绝对应该、也一定会牢牢地掌握在红十字会手中。\n这座建筑是他们的标志，维护良好，非常适合他们，尤其是对于众多将这里视为家园的捐赠者来说。 此外，献血中心以及大楼的各个方面都无法在其他任何地方复制，也不应该复制，即使是为了白宫园区扩建也不行，因为扩建有许多其他替代方案。\n感谢Cliff Holtz以及红十字会的所有人所提供的服务。\n请继续努力！ 此外，还要感谢GSA署长埃德·福斯特（Ed Forst），不仅感谢他正在出色地开展工作，还要感谢他进一步巩固了红十字会及其伟大而标志性总部的团结！\n唐纳德·J·特朗普\n特朗普",
+      "translated_via": "mymemory"
+    },
     {
       "id": "truth:https://trump.fm/post/ts_117894185768269858",
       "platform": "truth",

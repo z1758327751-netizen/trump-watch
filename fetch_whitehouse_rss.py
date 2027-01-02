@@ -510,15 +510,18 @@ def translate_items(items):
                 chars >= MAX_TRANSLATE_CHARS_PER_RUN:
             break
         try:
+            item_providers = set()
             if item.get("title") and not item.get("title_zh"):
                 item["title_zh"], provider = translate_text(item["title"])
-                providers.add(provider)
+                item_providers.add(provider)
                 chars += len(item["title"])
             if item.get("text") and not item.get("text_zh"):
                 item["text_zh"], provider = translate_text(item["text"])
-                providers.add(provider)
+                item_providers.add(provider)
                 chars += len(item["text"])
-            item["translated_via"] = "+".join(sorted(providers))
+            providers |= item_providers
+            if item_providers:
+                item["translated_via"] = "+".join(sorted(item_providers))
             done += 1
             failures = 0
             time.sleep(0.15)  # be gentle with the free endpoints

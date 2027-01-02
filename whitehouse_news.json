@@ -1,6 +1,6 @@
 {
   "source": "whitehouse.gov/news/feed + X @realDonaldTrump + Truth Social @realDonaldTrump (archive mirror)",
-  "updated_at": "2027-01-02T10:33:36+00:00",
+  "updated_at": "2027-01-02T11:05:01+00:00",
   "sources": {
     "whitehouse": {
       "ok": true,
@@ -11,10 +11,10 @@
     },
     "x": {
       "ok": true,
-      "mode": "archive-rss",
-      "count": 50,
-      "latest_published_at": "2026-12-20T22:31:02+00:00",
-      "error": "x-embed: HTTPError: HTTP Error 429: Too Many Requests"
+      "mode": "embed+archive-rss",
+      "count": 71,
+      "latest_published_at": "2027-01-01T23:23:52+00:00",
+      "error": ""
     },
     "truth": {
       "ok": true,
@@ -25,8 +25,8 @@
     },
     "translation": {
       "ok": true,
-      "mode": "google+placeholder",
-      "count": 130,
+      "mode": "google",
+      "count": 151,
       "pending": 0,
       "latest_published_at": "",
       "error": ""
@@ -629,6 +629,32 @@
       "importance": "high",
       "text_zh": "明天上午 9 点将在海湖庄园举行新闻发布会，参谋长联席会议主席凯恩将军、战争部长皮特·赫格斯、中央情报局局长约翰·拉特克利夫和国家情报总监杰伊·克莱顿将讨论并记录迄今为止对世界恐怖主义支持者伊朗伊斯兰共和国的成功袭击。\n我也同样会参加。\n感谢您对此事的关注！\n总统唐纳德·J.\n特朗普",
       "translated_via": "google+placeholder"
+    },
+    {
+      "id": "x:2139140581850783795",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA\n\nThis evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been",
+      "link": "https://x.com/realDonaldTrump/status/2139140581850783795",
+      "published_at": "2027-01-01T23:23:52+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 262833,
+        "reposts": 43245,
+        "replies": 33380
+      },
+      "media": [],
+      "via": "x-embed",
+      "tags": [
+        "伊朗",
+        "军事行动"
+      ],
+      "importance": "high",
+      "text_zh": "唐纳德·J. 的声明\n特朗普，美利坚合众国总统\n今晚，美国通过导弹、空中和无人机袭击袭击了伊朗伊斯兰共和国，此类袭击在现代军事时代是罕见的。\n这本来应该是",
+      "translated_via": "google"
     },
     {
       "id": "truth:https://trump.fm/post/ts_117889134011222781",
@@ -1530,19 +1556,23 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "The James T. Woods Act: In December, the House of Representatives and the Senate both passed the James T. Woods Act unanimously. In June 2026, the Administration announced its support for this Legislation that revamps Federal Sentencing Laws, targets online criminal networks, and cracks down on offenders who use child sex abuse material to extort and coerce children.\n \nROTOR Act: U.S. Aviation Safety Legislation, aimed at closing Civilian-Military Airspace gaps after the January 29, 2025 midair collision near Ronald Reagan Washington National Airport.\n\nThank you for your attention to this matter! President DONALD J. TRUMP",
+      "text": "The James T. Woods Act: In December, the House of Representatives and the Senate both passed the James T. Woods Act unanimously. In June 2026, the Administration announced its support for this Legislation that revamps Federal Sentencing Laws, targets online criminal networks, and",
       "link": "https://x.com/realDonaldTrump/status/2134778629884354654",
       "archive_link": "https://trump.fm/post/x_2134778629884354654",
       "published_at": "2026-12-20T22:31:02+00:00",
       "category_zh": "X 发言",
       "is_repost": false,
-      "via": "trumpfm-rss",
-      "tags": [
-        "军事行动"
-      ],
+      "via": "x-embed",
+      "tags": [],
       "importance": "high",
-      "text_zh": "詹姆斯·T.\n伍兹法案：12月，众议院和参议院均通过了詹姆斯·T·伍兹法案。\n伍兹一致通过法案。\n2026 年 6 月，政府宣布支持这项立法，该立法修改了联邦量刑法，针对在线犯罪网络，并打击使用儿童性虐待材料勒索和胁迫儿童的犯罪者。\n \nROTOR 法案：美国\n航空安全立法，旨在缩小 2025 年 1 月 29 日罗纳德·里根华盛顿国家机场附近发生的空中相撞事故后民用与军用空域之间的差距。\n感谢您对此事的关注！\n总统唐纳德·J.\n特朗普",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 13452,
+        "reposts": 2756,
+        "replies": 2143
+      },
+      "media": [],
+      "text_zh": "詹姆斯·T.\n伍兹法案：12月，众议院和参议院均通过了詹姆斯·T·伍兹法案。\n伍兹一致通过法案。\n2026 年 6 月，政府宣布支持这项修改联邦量刑法、针对在线犯罪网络和"
     },
     {
       "id": "x:2134778626931634644",
@@ -1550,20 +1580,23 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highlights:\n\nNominations: \n \nThe Senate last night confirmed its 6th en bloc slate of Nominees — 103 Nominations were included. \n\nIn the 119th Congress as a whole, 734 Nominees were confirmed — 80 of those are Article III Judges, including 14 Circuit Court Judges.\n \nIn the 115th Congress, the first two years of President Trump’s First Term, 715 Nominees were confirmed, and 75% went by unanimous consent (No recorded floor vote).\n \nIn this Congress, 16 of the 734 went by unanimous consent, representing just over 2% of the total Nominees. \n \nMore Trump Nominees were confirmed this Congress compared to the first two years of Trump 1.0, and despite unprecedented obstruction.\n\nIn the six years with Donald J. Trump as President, 322 Judges have been confirmed, one-third of the active Judiciary, and the most currently active in the History of our Country.\n \nIn the 119th Congress, Judicial Nominations were processed and confirmed at the fastest pace since President Ronald Reagan. \n \nThe Senate has confirmed the highest level of Judicial vacancies since 1977. In other words, as of right now, there is the lowest level of Judicial vacancies on the table in half a Century. All of this despite the constant harassment, negativity, procrastination and, the sheer will to lose of, Mitch McConnell, Thom Tillis, Bill Cassidy, John Cornyn, Susan Collins, and Lisa Murkowski.\n\nSignificant Legislation Passed includes:\n \nPermitting Legislation, which has been in negotiation for over 25 years, with no chance of passing — We got it passed, in full, in a Bipartisan manner, cutting red tape, accelerating critical Infrastructure projects, and getting America building again.\n \nHealth Care: Passed Bipartisan Health Legislation that boosts Health Care Price Transparency, and reforms the business practices of pharmacy middlemen, among other things.\n\nAmerica the Beautiful Act: Delivered Bipartisan passage to invest 3.6 Billion Dollars over two years in our National Parks, Public Lands, and Outdoor Recreation Infrastructure.\nKayleigh’s Law: Requires Courts to issue lifetime no-contact orders protecting victims of Federal violent felonies and sex crimes.\n\nFostering the Future Act: Delivered a major Bipartisan Victory championed by First Lady Melania Trump, modernizing Foster Care programs and expanding opportunities for Housing, Education, Workforce Training, and support for young people aging out of Foster Care.\n\nCollege Sports: Passed the Protect College Sports Act, establishing National Rules to bring greater Stability, Fairness, and Accountability to College Athletics.\n\nFISA Section 702: Secured a Bipartisan extension of this critical National Security and Intelligence authority, protecting our ability to detect and disrupt foreign threats to America.\n\nTCAVA: Passed the Major Richard Star Take Care of America’s Veterans Act, delivering a sweeping package of more than 60 Veterans’ priorities to strengthen benefits and access to care.\n\nFarm Bill: Delivered passage of the first comprehensive, five-year Farm Bill since President Trump’s First Term, providing long-term certainty for America’s Farmers and Ranchers. The Bipartisan Legislation strengthens the Agricultural safety net, investments in Rural Development and Conservation, supports Domestic Energy Production, and so much more.\n\nThe Fiscal Year 2027 Continuing Resolution: Through the leadership and negotiating prowess of the President, the Trump Administration successfully avoided another Government shutdown, and secure continued funding for the Federal Government.\n \nThe James T. Woods Act: In December, the House of Representatives and the Senate both passed the James T. Woods Act unanimously. In June 2026, the Admini",
+      "text": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been",
       "link": "https://x.com/realDonaldTrump/status/2134778626931634644",
       "archive_link": "https://trump.fm/post/x_2134778626931634644",
       "published_at": "2026-12-20T22:31:01+00:00",
       "category_zh": "X 发言",
       "is_repost": false,
-      "via": "trumpfm-rss",
-      "tags": [
-        "石油能源",
-        "选举"
-      ],
+      "via": "x-embed",
+      "tags": [],
       "importance": "high",
-      "text_zh": "虚假和完全腐败的新闻媒体拒绝报道，但过去几周是国会历史上最富有成效的立法会议之一。\n期待已久的法案、著名的两党改革和代际政策胜利都已经颁布。\n以下是亮点：\n提名： \n \n参议院昨晚确认了第六批提名人名单——其中包括 103 名提名。\n第 119 届大会总共确认了 734 名提名人，其中 80 名是第三条法官，其中包括 14 名巡回法院法官。\n \n在特朗普总统第一任期的前两年，第 115 届国会中，715 名提名人获得确认，其中 75% 获得一致同意（无现场投票记录）。\n \n在本届大会上，734 名候选人中有 16 名获得一致同意，仅占提名总数的 2% 多一点。\n \n与特朗普 1.0 的前两年相比，尽管遇到了前所未有的阻碍，但本届国会确认了更多的特朗普提名人。\n在与唐纳德·J. 一起度过的六年里\n特朗普就任总统后，已任命 322 名法官，占活跃司法机构的三分之一，也是我国历史上目前最活跃的法官。\n \n第 119 届国会以自罗纳德·里根总统以来最快的速度处理和确认司法提名。\n \n参议院确认了自 1977 年以来最高水平的司法职位空缺。\n换句话说，截至目前，司法职位空缺处于半个世纪以来的最低水平。\n尽管米奇·麦康奈尔、汤姆·蒂利斯、比尔·卡西迪、约翰·科宁、苏珊·柯林斯和丽莎·默科斯基不断受到骚扰、消极、拖延，而且一心想失去，但所有这一切还是发生了。\n通过的重要立法包括：\n \n许可立法已经谈判了 25 年多，没有通过的机会——我们以两党合作的方式全面通过了该法案，减少了繁文缛节，加速了关键基础设施项目，并让美国再次建设。\n \n医疗保健：通过了两党健康立法，提高了医疗保健价格透明度，并改革了药房中间商的商业行为等。\n《美国美丽法案》：获得两党通过，在两年内向我们的国家公园、公共土地和户外休闲基础设施投资 36 亿美元。\n凯利法：要求法院发布终身禁止接触令，保护联邦暴力重罪和性犯罪的受害者。\n《促进未来法案》：在第一夫人梅拉尼娅·特朗普的倡导下取得了两党的重大胜利，实现了寄养计划的现代化，扩大了住房、教育、劳动力培训的机会，并为脱离寄养的年轻人提供了支持。\n大学体育：通过了《保护大学体育法》，制定了国家规则，为大学体育带来更大的稳定性、公平性和责任感。\nFISA 第 702 条：确保这一重要的国家安全和情报机构得到两党的扩展，保护我们检测和破坏对美国的外国威胁的能力。\nTCAVA：通过了《理查德·斯塔少校照顾美国退伍军人法案》，提出了涵盖 60 多名退伍军人优先事项的全面一揽子计划，以加强福利和获得护理的机会。\n农业法案：通过了特朗普总统第一任期以来第一个全面的五年期农业法案，为美国农民和牧场主提供了长期的确定性。\n两党立法加强了农业安全网、农村发展和保护投资、支持国内能源生产等等。\n2027 财年持续决议：通过总统的领导和谈判能力，特朗普政府成功避免了政府再次关门，并确保为联邦政府提供持续的资金支持。\n \n詹姆斯·T.\n伍兹法案：12月，众议院和参议院均通过了詹姆斯·T·伍兹法案。\n伍兹一致通过法案。\n2026 年 6 月，管理员",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 55066,
+        "reposts": 10649,
+        "replies": 13206
+      },
+      "media": [],
+      "text_zh": "虚假和完全腐败的新闻媒体拒绝报道，但过去几周是国会历史上最富有成效的立法会议之一。\n期待已久的法案、著名的两党改革以及代际政策的胜利，都已通过"
     },
     {
       "id": "x:2117719664008851609",
@@ -1571,19 +1604,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/CKrjCmURKi pic.twitter.com/du0sEtyWU7",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/CKrjCmURKi https://t.co/du0sEtyWU7",
       "link": "https://x.com/realDonaldTrump/status/2117719664008851609",
       "archive_link": "https://trump.fm/post/x_2117719664008851609",
       "published_at": "2026-11-03T20:44:47+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的阿拉巴马州人民，走出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/CKrjCmURKi pic.twitter.com/du0sEtyWU7",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 2819,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJSNWsXsAEVlwZ.jpg"
+      ]
     },
     {
       "id": "x:2117719653078220972",
@@ -1591,19 +1632,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALASKA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/FZ9Xh9aXPK pic.twitter.com/tHkhIMNvex",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALASKA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/FZ9Xh9aXPK https://t.co/tHkhIMNvex",
       "link": "https://x.com/realDonaldTrump/status/2117719653078220972",
       "archive_link": "https://trump.fm/post/x_2117719653078220972",
       "published_at": "2026-11-03T20:44:45+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的阿拉斯加人民，出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/FZ9Xh9aXPK pic.twitter.com/tHkhIMNvex",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 5469,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJSIkGXQAATLCf.jpg"
+      ]
     },
     {
       "id": "x:2117719643515412550",
@@ -1611,19 +1660,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ARIZONA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/BACHtLTrCQ pic.twitter.com/CNQumZWlL6",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ARIZONA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/BACHtLTrCQ https://t.co/CNQumZWlL6",
       "link": "https://x.com/realDonaldTrump/status/2117719643515412550",
       "archive_link": "https://trump.fm/post/x_2117719643515412550",
       "published_at": "2026-11-03T20:44:42+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的亚利桑那州人民，出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/BACHtLTrCQ pic.twitter.com/CNQumZWlL6",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 3767,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJSEglWsAAAmTg.jpg"
+      ]
     },
     {
       "id": "x:2117719632958439666",
@@ -1631,19 +1688,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ARKANSAS, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/aRxnNKfieb pic.twitter.com/qypXShqTJd",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ARKANSAS, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/aRxnNKfieb https://t.co/qypXShqTJd",
       "link": "https://x.com/realDonaldTrump/status/2117719632958439666",
       "archive_link": "https://trump.fm/post/x_2117719632958439666",
       "published_at": "2026-11-03T20:44:40+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的阿肯色州人民，出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/aRxnNKfieb pic.twitter.com/qypXShqTJd",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 1922,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJR4oiWgAAaEMa.jpg"
+      ]
     },
     {
       "id": "x:2117719622057173270",
@@ -1651,18 +1716,53 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF CALIFORNIA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/bznQ8FMHS2 pic.twitter.com/7JCOZhgPqH",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF CALIFORNIA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/bznQ8FMHS2 https://t.co/7JCOZhgPqH",
       "link": "https://x.com/realDonaldTrump/status/2117719622057173270",
       "archive_link": "https://trump.fm/post/x_2117719622057173270",
       "published_at": "2026-11-03T20:44:37+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的加利福尼亚人民，出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/bznQ8FMHS2 pic.twitter.com/7JCOZhgPqH",
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 7482,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRtatW0AA9wFI.jpg"
+      ]
+    },
+    {
+      "id": "x:2117719611588136976",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF COLORADO, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/2TZNJmSoVc https://t.co/gjIqVahWED",
+      "link": "https://x.com/realDonaldTrump/status/2117719611588136976",
+      "published_at": "2026-11-03T20:44:35+00:00",
+      "category_zh": "X 发言",
+      "is_repost": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 2493,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRnMbXUAAIyO_.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "RT @realDonaldTrump：对伟大的科罗拉多州人民来说，出去为这些伟大的爱国者投票吧！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/2TZNJmSoVc https://t.co/gjIqVahWED",
       "translated_via": "google"
     },
     {
@@ -1671,19 +1771,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF FLORIDA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/CwxEky3qOr pic.twitter.com/sJQKUWWYth",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF FLORIDA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/CwxEky3qOr https://t.co/sJQKUWWYth",
       "link": "https://x.com/realDonaldTrump/status/2117719600796180942",
       "archive_link": "https://trump.fm/post/x_2117719600796180942",
       "published_at": "2026-11-03T20:44:32+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的佛罗里达人民，走出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/CwxEky3q 或 pic.twitter.com/sJQKUWWYth",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 6082,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRZ8SXgAAn9eF.jpg"
+      ]
     },
     {
       "id": "x:2117719592130973893",
@@ -1691,18 +1799,53 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF GEORGIA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/xwQU6eorQh pic.twitter.com/wXiiITQusq",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF GEORGIA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/xwQU6eorQh https://t.co/wXiiITQusq",
       "link": "https://x.com/realDonaldTrump/status/2117719592130973893",
       "archive_link": "https://trump.fm/post/x_2117719592130973893",
       "published_at": "2026-11-03T20:44:30+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的格鲁吉亚人民，出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/xwQU6eorQh pic.twitter.com/wXiiITQusq",
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 2557,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRUoOXsAEB8uo.jpg"
+      ]
+    },
+    {
+      "id": "x:2117719580386713839",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF IDAHO, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/PrVlUuLqv8 https://t.co/GoQmfuj9mA",
+      "link": "https://x.com/realDonaldTrump/status/2117719580386713839",
+      "published_at": "2026-11-03T20:44:27+00:00",
+      "category_zh": "X 发言",
+      "is_repost": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1464,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRMoaWcAEE_Pb.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "RT @realDonaldTrump：致伟大的爱达荷州人民，走出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/PrVlUuLqv8 https://t.co/GoQmfuj9mA",
       "translated_via": "google"
     },
     {
@@ -1711,19 +1854,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ILLINOIS, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/pQhJco9eZg pic.twitter.com/co0wxXj6F8",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ILLINOIS, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/pQhJco9eZg https://t.co/co0wxXj6F8",
       "link": "https://x.com/realDonaldTrump/status/2117719569871557097",
       "archive_link": "https://trump.fm/post/x_2117719569871557097",
       "published_at": "2026-11-03T20:44:25+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的伊利诺伊州人民，出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/pQhJco9eZg pic.twitter.com/co0wxXj6F8",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 3462,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRHMXXgAADXNS.jpg"
+      ]
     },
     {
       "id": "x:2117719543342649774",
@@ -1731,19 +1882,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF INDIANA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/oC33wScOTF pic.twitter.com/x0V2IhQda0",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF INDIANA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/oC33wScOTF https://t.co/x0V2IhQda0",
       "link": "https://x.com/realDonaldTrump/status/2117719543342649774",
       "archive_link": "https://trump.fm/post/x_2117719543342649774",
       "published_at": "2026-11-03T20:44:19+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：对伟大的印第安纳人民来说，出去为这些伟大的爱国者投票吧！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/oC33wScOTF pic.twitter.com/x0V2IhQda0",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 2860,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJde5IXoAA1Zk1.jpg"
+      ]
     },
     {
       "id": "x:2117719506915295602",
@@ -1751,18 +1910,53 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF IOWA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/SYd0xCuKPl pic.twitter.com/bFE1IeJLZk",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF IOWA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/SYd0xCuKPl https://t.co/bFE1IeJLZk",
       "link": "https://x.com/realDonaldTrump/status/2117719506915295602",
       "archive_link": "https://trump.fm/post/x_2117719506915295602",
       "published_at": "2026-11-03T20:44:10+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：对于爱荷华州的伟大人民，请出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/SYd0xCuKPl pic.twitter.com/bFE1IeJLZk",
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 1743,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQ7cbXEAAjJNY.jpg"
+      ]
+    },
+    {
+      "id": "x:2117719478264103152",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF KANSAS, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/kOlCyhMlHm https://t.co/C1z93sqS2x",
+      "link": "https://x.com/realDonaldTrump/status/2117719478264103152",
+      "published_at": "2026-11-03T20:44:03+00:00",
+      "category_zh": "X 发言",
+      "is_repost": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1652,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQyCPXAAAxIV6.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "RT @realDonaldTrump：致伟大的堪萨斯人民，出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/kOlCyhMlHm https://t.co/C1z93sqS2x",
       "translated_via": "google"
     },
     {
@@ -1771,19 +1965,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF KENTUCKY, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/GCKdaGsSij pic.twitter.com/ugPm5YVGgd",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF KENTUCKY, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/GCKdaGsSij https://t.co/ugPm5YVGgd",
       "link": "https://x.com/realDonaldTrump/status/2117719467308245151",
       "archive_link": "https://trump.fm/post/x_2117719467308245151",
       "published_at": "2026-11-03T20:44:00+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的肯塔基州人民，出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/GCKdaGsSij pic.twitter.com/ugPm5YVGgd",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 1903,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQtBTXQAA4h4r.jpg"
+      ]
     },
     {
       "id": "x:2117719456852181069",
@@ -1791,19 +1993,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF LOUISIANA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/eO6OHtaC4v pic.twitter.com/9CfvkwCm6i",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF LOUISIANA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/eO6OHtaC4v https://t.co/9CfvkwCm6i",
       "link": "https://x.com/realDonaldTrump/status/2117719456852181069",
       "archive_link": "https://trump.fm/post/x_2117719456852181069",
       "published_at": "2026-11-03T20:43:58+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的路易斯安那人民，走出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/eO6OHtaC4v pic.twitter.com/9CfvkwCm6i",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 1742,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQo7lXQAIJ31h.jpg"
+      ]
     },
     {
       "id": "x:2117719445879603348",
@@ -1811,19 +2021,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF MARYLAND, GET OUT AND VOTE for Congressman Andy Harris! He has my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/y1mF3zxz2K pic.twitter.com/JhOTmLrSNi",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF MARYLAND, GET OUT AND VOTE for Congressman Andy Harris! He has my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/y1mF3zxz2K https://t.co/JhOTmLrSNi",
       "link": "https://x.com/realDonaldTrump/status/2117719445879603348",
       "archive_link": "https://trump.fm/post/x_2117719445879603348",
       "published_at": "2026-11-03T20:43:55+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的马里兰州人民，出去投票给国会议员安迪·哈里斯！\n他得到了我的完全认可，永远不会让你失望！\n总统唐纳德·J.\n特朗普 https://t.co/y1mF3zxz2K pic.twitter.com/JhOTmLrSNi",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 1793,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQfSlWcAE8Aqk.jpg"
+      ]
     },
     {
       "id": "x:2117719436064924046",
@@ -1831,19 +2049,27 @@
       "source_label": "X · @realDonaldTrump",
       "author": "Donald J. Trump",
       "title": "",
-      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF MICHIGAN, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/pR1I8dMcwB pic.twitter.com/B4T8AYALJ6",
+      "text": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF MICHIGAN, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/pR1I8dMcwB https://t.co/B4T8AYALJ6",
       "link": "https://x.com/realDonaldTrump/status/2117719436064924046",
       "archive_link": "https://trump.fm/post/x_2117719436064924046",
       "published_at": "2026-11-03T20:43:53+00:00",
       "category_zh": "X 发言",
       "is_repost": true,
-      "via": "trumpfm-rss",
+      "via": "x-embed",
       "tags": [
         "选举"
       ],
       "importance": "high",
       "text_zh": "RT @realDonaldTrump：致伟大的密歇根人民，出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/pR1I8dMcwB pic.twitter.com/B4T8AYALJ6",
-      "translated_via": "google"
+      "translated_via": "google",
+      "metrics": {
+        "likes": 0,
+        "reposts": 5587,
+        "replies": 0
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQVTgWsAAV-Jx.jpg"
+      ]
     },
     {
       "id": "x:2117719415664062891",
@@ -2511,6 +2737,465 @@
       ],
       "importance": "high",
       "text_zh": "州代表“MAGA”Meg Weinberger 是一位美国第一爱国者，她代表佛罗里达州第 94 州议会选区做了令人难以置信的工作！\n \n梅格一直都是“MAGA”，她从一开始就和我们在一起，帮助推进我们的“美国优先”议程。\n在州议会大厦，她孜孜不倦地努力发展我们的经济，削减税收和法规，捍卫美国能源主导地位，促进美国制造，保持我们的边境安全，制止移民犯罪，加强我们的军队/退伍军人，保障我们的选举，并捍卫我们始终受到围困的第二修正案。\n \n我完全支持“MAGA”梅格·温伯格再次当选！\n出去投票给“MAGA”MEG——她永远不会让你失望！\n总统唐纳德·J.\n特朗普",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117357564073496823",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF INDIANA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/oC33wScOTF https://t.co/x0V2IhQda0",
+      "link": "https://x.com/realDonaldTrump/status/2117357564073496823",
+      "published_at": "2026-11-02T20:45:56+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 10977,
+        "reposts": 2860,
+        "replies": 1043
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJde5IXoAA1Zk1.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的印第安纳人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/oC33wScOTF https://t.co/x0V2IhQda0",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117345168496169036",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/CKrjCmURKi https://t.co/du0sEtyWU7",
+      "link": "https://x.com/realDonaldTrump/status/2117345168496169036",
+      "published_at": "2026-11-02T19:56:41+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 11534,
+        "reposts": 2819,
+        "replies": 1131
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJSNWsXsAEVlwZ.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的阿拉巴马州人民，请出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/CKrjCmURKi https://t.co/du0sEtyWU7",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117345085947777431",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF ALASKA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/FZ9Xh9aXPK https://t.co/tHkhIMNvex",
+      "link": "https://x.com/realDonaldTrump/status/2117345085947777431",
+      "published_at": "2026-11-02T19:56:21+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 19249,
+        "reposts": 5469,
+        "replies": 870
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJSIkGXQAATLCf.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的阿拉斯加人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/FZ9Xh9aXPK https://t.co/tHkhIMNvex",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117345016129413341",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF ARIZONA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/BACHtLTrCQ https://t.co/CNQumZWlL6",
+      "link": "https://x.com/realDonaldTrump/status/2117345016129413341",
+      "published_at": "2026-11-02T19:56:04+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 12737,
+        "reposts": 3767,
+        "replies": 901
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJSEglWsAAAmTg.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的亚利桑那州人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/BACHtLTrCQ https://t.co/CNQumZWlL6",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117344811686494316",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF ARKANSAS, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/aRxnNKfieb https://t.co/qypXShqTJd",
+      "link": "https://x.com/realDonaldTrump/status/2117344811686494316",
+      "published_at": "2026-11-02T19:55:16+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 7379,
+        "reposts": 1922,
+        "replies": 526
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJR4oiWgAAaEMa.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的阿肯色州人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/aRxnNKfieb https://t.co/qypXShqTJd",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117344620065755479",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF CALIFORNIA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/bznQ8FMHS2 https://t.co/7JCOZhgPqH",
+      "link": "https://x.com/realDonaldTrump/status/2117344620065755479",
+      "published_at": "2026-11-02T19:54:30+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 28101,
+        "reposts": 7482,
+        "replies": 1660
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRtatW0AA9wFI.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的加利福尼亚人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/bznQ8FMHS2 https://t.co/7JCOZhgPqH",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117344512192262464",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF COLORADO, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/2TZNJmSoVc https://t.co/gjIqVahWED",
+      "link": "https://x.com/realDonaldTrump/status/2117344512192262464",
+      "published_at": "2026-11-02T19:54:04+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 9104,
+        "reposts": 2493,
+        "replies": 593
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRnMbXUAAIyO_.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的科罗拉多州人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/2TZNJmSoVc https://t.co/gjIqVahWED",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117344285674906050",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF FLORIDA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/CwxEky3qOr https://t.co/sJQKUWWYth",
+      "link": "https://x.com/realDonaldTrump/status/2117344285674906050",
+      "published_at": "2026-11-02T19:53:10+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 23972,
+        "reposts": 6082,
+        "replies": 1644
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRZ8SXgAAn9eF.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的佛罗里达人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/CwxEky3q 或 https://t.co/sJQKUWWYth",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117344194260079035",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF GEORGIA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/xwQU6eorQh https://t.co/wXiiITQusq",
+      "link": "https://x.com/realDonaldTrump/status/2117344194260079035",
+      "published_at": "2026-11-02T19:52:48+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 8950,
+        "reposts": 2557,
+        "replies": 536
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRUoOXsAEB8uo.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的格鲁吉亚人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/xwQU6eorQh https://t.co/wXiiITQusq",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117344056296784140",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF IDAHO, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/PrVlUuLqv8 https://t.co/GoQmfuj9mA",
+      "link": "https://x.com/realDonaldTrump/status/2117344056296784140",
+      "published_at": "2026-11-02T19:52:16+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 5173,
+        "reposts": 1464,
+        "replies": 331
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRMoaWcAEE_Pb.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的爱达荷州人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/PrVlUuLqv8 https://t.co/GoQmfuj9mA",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117343963359449271",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF ILLINOIS, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/pQhJco9eZg https://t.co/co0wxXj6F8",
+      "link": "https://x.com/realDonaldTrump/status/2117343963359449271",
+      "published_at": "2026-11-02T19:51:53+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 13137,
+        "reposts": 3462,
+        "replies": 876
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJRHMXXgAADXNS.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的伊利诺伊州人民，请出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/pQhJco9eZg https://t.co/co0wxXj6F8",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117343760615084255",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF IOWA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/SYd0xCuKPl https://t.co/bFE1IeJLZk",
+      "link": "https://x.com/realDonaldTrump/status/2117343760615084255",
+      "published_at": "2026-11-02T19:51:05+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 6625,
+        "reposts": 1743,
+        "replies": 381
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQ7cbXEAAjJNY.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的爱荷华人民，请出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/SYd0xCuKPl https://t.co/bFE1IeJLZk",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117343599436427689",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF KANSAS, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/kOlCyhMlHm https://t.co/C1z93sqS2x",
+      "link": "https://x.com/realDonaldTrump/status/2117343599436427689",
+      "published_at": "2026-11-02T19:50:27+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 6327,
+        "reposts": 1652,
+        "replies": 410
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQyCPXAAAxIV6.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的堪萨斯人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/kOlCyhMlHm https://t.co/C1z93sqS2x",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117343513751044423",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF KENTUCKY, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/GCKdaGsSij https://t.co/ugPm5YVGgd",
+      "link": "https://x.com/realDonaldTrump/status/2117343513751044423",
+      "published_at": "2026-11-02T19:50:06+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 6764,
+        "reposts": 1903,
+        "replies": 548
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQtBTXQAA4h4r.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的肯塔基州人民，请出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/GCKdaGsSij https://t.co/ugPm5YVGgd",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117343443118875087",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF LOUISIANA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/eO6OHtaC4v https://t.co/9CfvkwCm6i",
+      "link": "https://x.com/realDonaldTrump/status/2117343443118875087",
+      "published_at": "2026-11-02T19:49:49+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 6331,
+        "reposts": 1742,
+        "replies": 369
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQo7lXQAIJ31h.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的路易斯安那人民，请出去为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/eO6OHtaC4v https://t.co/9CfvkwCm6i",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117343277615927668",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF MARYLAND, GET OUT AND VOTE for Congressman Andy Harris! He has my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/y1mF3zxz2K https://t.co/JhOTmLrSNi",
+      "link": "https://x.com/realDonaldTrump/status/2117343277615927668",
+      "published_at": "2026-11-02T19:49:10+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 7284,
+        "reposts": 1793,
+        "replies": 485
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQfSlWcAE8Aqk.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的马里兰州人民，请出去投票给国会议员安迪·哈里斯！\n他得到了我的完全认可，永远不会让你失望！\n总统唐纳德·J.\n特朗普 https://t.co/y1mF3zxz2K https://t.co/JhOTmLrSNi",
+      "translated_via": "google"
+    },
+    {
+      "id": "x:2117343105317843116",
+      "platform": "x",
+      "source_label": "X · @realDonaldTrump",
+      "author": "Donald J. Trump",
+      "title": "",
+      "text": "TO THE GREAT PEOPLE OF MICHIGAN, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement and will never let you down! President DONALD J. TRUMP https://t.co/pR1I8dMcwB https://t.co/B4T8AYALJ6",
+      "link": "https://x.com/realDonaldTrump/status/2117343105317843116",
+      "published_at": "2026-11-02T19:48:29+00:00",
+      "category_zh": "X 发言",
+      "is_repost": false,
+      "metrics": {
+        "likes": 19777,
+        "reposts": 5587,
+        "replies": 1251
+      },
+      "media": [
+        "https://pbs.twimg.com/media/HWJQVTgWsAAV-Jx.jpg"
+      ],
+      "via": "x-embed",
+      "tags": [
+        "选举"
+      ],
+      "importance": "high",
+      "text_zh": "伟大的密歇根人民，请走出去，为这些伟大的爱国者投票！\n他们得到了我的完全认可，永远不会让您失望！\n总统唐纳德·J.\n特朗普 https://t.co/pR1I8dMcwB https://t.co/B4T8AYALJ6",
       "translated_via": "google"
     }
   ]
